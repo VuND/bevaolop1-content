@@ -1,0 +1,165 @@
+{
+ "mo_ta": "Bài tìm chữ cái đầu. chu = chữ cái đầu tiên của tu (chỉ một chữ cái, không dùng ch, nh, ng, th, tr, gi, qu…).",
+ "tu": [
+  {
+   "hinh": "🐟",
+   "tu": "cá",
+   "chu": "c"
+  },
+  {
+   "hinh": "🐄",
+   "tu": "bò",
+   "chu": "b"
+  },
+  {
+   "hinh": "🐔",
+   "tu": "gà",
+   "chu": "g"
+  },
+  {
+   "hinh": "🐱",
+   "tu": "mèo",
+   "chu": "m"
+  },
+  {
+   "hinh": "🍄",
+   "tu": "nấm",
+   "chu": "n"
+  },
+  {
+   "hinh": "🍎",
+   "tu": "táo",
+   "chu": "t"
+  },
+  {
+   "hinh": "🐘",
+   "tu": "voi",
+   "chu": "v"
+  },
+  {
+   "hinh": "🍐",
+   "tu": "lê",
+   "chu": "l"
+  },
+  {
+   "hinh": "🌸",
+   "tu": "hoa",
+   "chu": "h"
+  },
+  {
+   "hinh": "🐐",
+   "tu": "dê",
+   "chu": "d"
+  },
+  {
+   "hinh": "🐸",
+   "tu": "ếch",
+   "chu": "ê"
+  },
+  {
+   "hinh": "🐝",
+   "tu": "ong",
+   "chu": "o"
+  },
+  {
+   "hinh": "🥛",
+   "tu": "sữa",
+   "chu": "s"
+  },
+  {
+   "hinh": "🐢",
+   "tu": "rùa",
+   "chu": "r"
+  },
+  {
+   "hinh": "🥭",
+   "tu": "xoài",
+   "chu": "x"
+  },
+  {
+   "hinh": "🦆",
+   "tu": "vịt",
+   "chu": "v"
+  },
+  {
+   "hinh": "🐻",
+   "tu": "gấu",
+   "chu": "g"
+  },
+  {
+   "hinh": "🦀",
+   "tu": "cua",
+   "chu": "c"
+  },
+  {
+   "hinh": "🐍",
+   "tu": "rắn",
+   "chu": "r"
+  },
+  {
+   "hinh": "🦌",
+   "tu": "hươu",
+   "chu": "h"
+  },
+  {
+   "hinh": "🐜",
+   "tu": "kiến",
+   "chu": "k"
+  },
+  {
+   "hinh": "🍍",
+   "tu": "dứa",
+   "chu": "d"
+  },
+  {
+   "hinh": "🎈",
+   "tu": "bóng",
+   "chu": "b"
+  },
+  {
+   "hinh": "⭐",
+   "tu": "sao",
+   "chu": "s"
+  },
+  {
+   "hinh": "🐷",
+   "tu": "lợn",
+   "chu": "l"
+  },
+  {
+   "hinh": "🍯",
+   "tu": "mật ong",
+   "chu": "m"
+  },
+  {
+   "hinh": "🍑",
+   "tu": "đào",
+   "chu": "đ"
+  },
+  {
+   "hinh": "👶",
+   "tu": "em bé",
+   "chu": "e"
+  },
+  {
+   "hinh": "🦉",
+   "tu": "cú",
+   "chu": "c"
+  },
+  {
+   "hinh": "🍦",
+   "tu": "kem",
+   "chu": "k"
+  },
+  {
+   "hinh": "🐑",
+   "tu": "cừu",
+   "chu": "c"
+  },
+  {
+   "hinh": "🦋",
+   "tu": "bướm",
+   "chu": "b"
+  }
+ ]
+}

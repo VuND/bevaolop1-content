@@ -1,0 +1,245 @@
+{
+ "mo_ta": "Ghép vần mức cơ bản: tiếng chỉ có âm đầu + một nguyên âm + dấu thanh (ví dụ: bà, cá, nhà). cum_tu là cách gọi đầy đủ để đọc cho bé.",
+ "tu": [
+  {
+   "hinh": "🐓",
+   "tieng": "gà",
+   "cum_tu": "con gà"
+  },
+  {
+   "hinh": "👵",
+   "tieng": "bà",
+   "cum_tu": "bà"
+  },
+  {
+   "hinh": "👶",
+   "tieng": "bé",
+   "cum_tu": "em bé"
+  },
+  {
+   "hinh": "🐟",
+   "tieng": "cá",
+   "cum_tu": "con cá"
+  },
+  {
+   "hinh": "🐄",
+   "tieng": "bò",
+   "cum_tu": "con bò"
+  },
+  {
+   "hinh": "🐅",
+   "tieng": "hổ",
+   "cum_tu": "con hổ"
+  },
+  {
+   "hinh": "🐕",
+   "tieng": "chó",
+   "cum_tu": "con chó"
+  },
+  {
+   "hinh": "🐇",
+   "tieng": "thỏ",
+   "cum_tu": "con thỏ"
+  },
+  {
+   "hinh": "🚩",
+   "tieng": "cờ",
+   "cum_tu": "lá cờ"
+  },
+  {
+   "hinh": "🍃",
+   "tieng": "lá",
+   "cum_tu": "chiếc lá"
+  },
+  {
+   "hinh": "🍇",
+   "tieng": "nho",
+   "cum_tu": "chùm nho"
+  },
+  {
+   "hinh": "🌽",
+   "tieng": "ngô",
+   "cum_tu": "bắp ngô"
+  },
+  {
+   "hinh": "🐐",
+   "tieng": "dê",
+   "cum_tu": "con dê"
+  },
+  {
+   "hinh": "🌿",
+   "tieng": "cỏ",
+   "cum_tu": "đám cỏ"
+  },
+  {
+   "hinh": "📓",
+   "tieng": "vở",
+   "cum_tu": "quyển vở"
+  },
+  {
+   "hinh": "🧢",
+   "tieng": "mũ",
+   "cum_tu": "cái mũ"
+  },
+  {
+   "hinh": "🏠",
+   "tieng": "nhà",
+   "cum_tu": "ngôi nhà"
+  },
+  {
+   "hinh": "🪑",
+   "tieng": "ghế",
+   "cum_tu": "cái ghế"
+  },
+  {
+   "hinh": "🦉",
+   "tieng": "cú",
+   "cum_tu": "con cú"
+  },
+  {
+   "hinh": "🎋",
+   "tieng": "tre",
+   "cum_tu": "cây tre"
+  },
+  {
+   "hinh": "🍜",
+   "tieng": "phở",
+   "cum_tu": "bát phở"
+  },
+  {
+   "hinh": "🧺",
+   "tieng": "rổ",
+   "cum_tu": "cái rổ"
+  },
+  {
+   "hinh": "🚗",
+   "tieng": "xe",
+   "cum_tu": "xe ô tô"
+  },
+  {
+   "hinh": "🪨",
+   "tieng": "đá",
+   "cum_tu": "hòn đá"
+  },
+  {
+   "hinh": "👩",
+   "tieng": "mẹ",
+   "cum_tu": "mẹ"
+  },
+  {
+   "hinh": "👨",
+   "tieng": "bố",
+   "cum_tu": "bố"
+  },
+  {
+   "hinh": "🧑‍🏫",
+   "tieng": "cô",
+   "cum_tu": "cô giáo"
+  },
+  {
+   "hinh": "🍵",
+   "tieng": "chè",
+   "cum_tu": "cốc chè"
+  },
+  {
+   "hinh": "🐞",
+   "tieng": "bọ",
+   "cum_tu": "bọ rùa"
+  },
+  {
+   "hinh": "🍆",
+   "tieng": "cà",
+   "cum_tu": "quả cà"
+  },
+  {
+   "hinh": "🐦",
+   "tieng": "sẻ",
+   "cum_tu": "chim sẻ"
+  },
+  {
+   "hinh": "🦁",
+   "tieng": "sư",
+   "cum_tu": "sư tử"
+  },
+  {
+   "hinh": "🌷",
+   "tieng": "nụ",
+   "cum_tu": "nụ hoa"
+  },
+  {
+   "hinh": "🎨",
+   "tieng": "vẽ",
+   "cum_tu": "tranh vẽ"
+  },
+  {
+   "hinh": "🦗",
+   "tieng": "dế",
+   "cum_tu": "con dế"
+  },
+  {
+   "hinh": "🛌",
+   "tieng": "ngủ",
+   "cum_tu": "đi ngủ"
+  },
+  {
+   "hinh": "🏖️",
+   "tieng": "hè",
+   "cum_tu": "mùa hè"
+  },
+  {
+   "hinh": "🏞️",
+   "tieng": "hồ",
+   "cum_tu": "hồ nước"
+  },
+  {
+   "hinh": "🍜",
+   "tieng": "mì",
+   "cum_tu": "bát mì"
+  },
+  {
+   "hinh": "🦛",
+   "tieng": "hà",
+   "cum_tu": "hà mã"
+  },
+  {
+   "hinh": "🛶",
+   "tieng": "đò",
+   "cum_tu": "con đò"
+  },
+  {
+   "hinh": "🌰",
+   "tieng": "dẻ",
+   "cum_tu": "hạt dẻ"
+  },
+  {
+   "hinh": "🥣",
+   "tieng": "tô",
+   "cum_tu": "cái tô"
+  },
+  {
+   "hinh": "🧵",
+   "tieng": "chỉ",
+   "cum_tu": "cuộn chỉ"
+  },
+  {
+   "hinh": "👛",
+   "tieng": "ví",
+   "cum_tu": "cái ví"
+  },
+  {
+   "hinh": "🎸",
+   "tieng": "ghi",
+   "cum_tu": "đàn ghi ta"
+  },
+  {
+   "hinh": "✉️",
+   "tieng": "thư",
+   "cum_tu": "lá thư"
+  },
+  {
+   "hinh": "🏺",
+   "tieng": "lọ",
+   "cum_tu": "cái lọ"
+  }
+ ]
+}

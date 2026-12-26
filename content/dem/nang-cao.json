@@ -1,0 +1,147 @@
+{
+ "mo_ta": "Mức nâng cao. dem_dung_loai: hình trộn lẫn, bé đếm đúng một loại. chan_con_vat: đếm chân (chan = số chân của 1 con, chỉ 2 hoặc 4).",
+ "dem_dung_loai": [
+  {
+   "hinh": "🍎",
+   "ten": "quả táo",
+   "en": "apples"
+  },
+  {
+   "hinh": "🍌",
+   "ten": "quả chuối",
+   "en": "bananas"
+  },
+  {
+   "hinh": "🍓",
+   "ten": "quả dâu",
+   "en": "strawberries"
+  },
+  {
+   "hinh": "⭐",
+   "ten": "ngôi sao",
+   "en": "stars"
+  },
+  {
+   "hinh": "🎈",
+   "ten": "quả bóng bay",
+   "en": "balloons"
+  },
+  {
+   "hinh": "🐟",
+   "ten": "con cá",
+   "en": "fish"
+  },
+  {
+   "hinh": "🌸",
+   "ten": "bông hoa",
+   "en": "flowers"
+  },
+  {
+   "hinh": "🐤",
+   "ten": "con gà con",
+   "en": "chicks"
+  },
+  {
+   "hinh": "🍊",
+   "ten": "quả cam",
+   "en": "oranges"
+  },
+  {
+   "hinh": "🐞",
+   "ten": "con bọ rùa",
+   "en": "ladybugs"
+  },
+  {
+   "hinh": "🦆",
+   "ten": "con vịt",
+   "en": "ducks"
+  },
+  {
+   "hinh": "🍄",
+   "ten": "cây nấm",
+   "en": "mushrooms"
+  },
+  {
+   "hinh": "🐢",
+   "ten": "con rùa",
+   "en": "turtles"
+  },
+  {
+   "hinh": "🚗",
+   "ten": "chiếc ô tô",
+   "en": "cars"
+  },
+  {
+   "hinh": "🦋",
+   "ten": "con bướm",
+   "en": "butterflies"
+  },
+  {
+   "hinh": "🍪",
+   "ten": "cái bánh quy",
+   "en": "cookies"
+  }
+ ],
+ "chan_con_vat": [
+  {
+   "hinh": "🐔",
+   "ten": "con gà",
+   "en": "chickens",
+   "chan": 2
+  },
+  {
+   "hinh": "🦆",
+   "ten": "con vịt",
+   "en": "ducks",
+   "chan": 2
+  },
+  {
+   "hinh": "🐱",
+   "ten": "con mèo",
+   "en": "cats",
+   "chan": 4
+  },
+  {
+   "hinh": "🐶",
+   "ten": "con chó",
+   "en": "dogs",
+   "chan": 4
+  },
+  {
+   "hinh": "🐮",
+   "ten": "con bò",
+   "en": "cows",
+   "chan": 4
+  },
+  {
+   "hinh": "🐷",
+   "ten": "con lợn",
+   "en": "pigs",
+   "chan": 4
+  },
+  {
+   "hinh": "🐰",
+   "ten": "con thỏ",
+   "en": "rabbits",
+   "chan": 4
+  },
+  {
+   "hinh": "🐐",
+   "ten": "con dê",
+   "en": "goats",
+   "chan": 4
+  },
+  {
+   "hinh": "🐧",
+   "ten": "con chim cánh cụt",
+   "en": "penguins",
+   "chan": 2
+  },
+  {
+   "hinh": "🐦",
+   "ten": "con chim",
+   "en": "birds",
+   "chan": 2
+  }
+ ]
+}

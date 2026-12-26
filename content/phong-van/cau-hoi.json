@@ -1,0 +1,125 @@
+{
+ "mo_ta": "Câu hỏi luyện phỏng vấn. goi_y = lời khuyên cho bố mẹ, en = câu hỏi tiếng Anh.",
+ "cau_hoi": [
+  {
+   "hoi": "Con tên là gì? Con mấy tuổi?",
+   "goi_y": "Tập trả lời đủ câu: \"Con tên là …, con … tuổi ạ.\"",
+   "en": "What is your name? How old are you?"
+  },
+  {
+   "hoi": "Bố mẹ con tên là gì? Bố mẹ làm nghề gì?",
+   "goi_y": "Nhiều trường hỏi đúng câu này. Cho con nói cả họ tên đầy đủ.",
+   "en": "What are your parents' names? What do they do?"
+  },
+  {
+   "hoi": "Con có nhớ số điện thoại của bố hoặc mẹ không?",
+   "goi_y": "Tập đọc chậm từng cụm 4 – 3 – 3 số.",
+   "en": "Do you know your mum's or dad's phone number?"
+  },
+  {
+   "hoi": "Nhà con ở đâu?",
+   "goi_y": "Chỉ cần tên khu, tên tòa hoặc tên đường là đủ.",
+   "en": "Where do you live?"
+  },
+  {
+   "hoi": "Con học trường mầm non nào? Cô giáo con tên gì?",
+   "goi_y": "Thường là câu mở đầu để con bớt run.",
+   "en": "Which kindergarten do you go to? What is your teacher's name?"
+  },
+  {
+   "hoi": "Con hãy giới thiệu về bản thân mình.",
+   "goi_y": "Ngôi Sao yêu cầu video khoảng 3 phút: tên, sở thích, việc hằng ngày, năng khiếu.",
+   "en": "Please tell me about yourself."
+  },
+  {
+   "hoi": "Buổi sáng con thường làm những việc gì?",
+   "goi_y": "Kể theo thứ tự: dậy, đánh răng, ăn sáng, đi học. Cô đánh giá khả năng sắp xếp ý.",
+   "en": "What do you usually do in the morning?"
+  },
+  {
+   "hoi": "Con thích làm gì nhất? Vì sao?",
+   "goi_y": "Khuyến khích con nói thêm \"vì…\", đó là điểm cộng.",
+   "en": "What do you like doing most? Why?"
+  },
+  {
+   "hoi": "Nếu bạn ngồi cạnh bị ngã, con sẽ làm gì?",
+   "goi_y": "Câu hỏi tình huống về kỹ năng xã hội: đỡ bạn dậy, báo cô giáo.",
+   "en": "If the friend next to you falls down, what will you do?"
+  },
+  {
+   "hoi": "Nếu con bị lạc mẹ trong siêu thị, con sẽ làm gì?",
+   "goi_y": "Đứng yên, tìm cô chú nhân viên, đọc số điện thoại của mẹ.",
+   "en": "If you get lost in the supermarket, what will you do?"
+  },
+  {
+   "hoi": "Con kể cho cô nghe về một con vật con thích.",
+   "goi_y": "Gợi ý: nó màu gì, ăn gì, sống ở đâu.",
+   "en": "Tell me about an animal you like."
+  },
+  {
+   "hoi": "Vì sao con muốn đi học lớp 1?",
+   "goi_y": "Không cần câu \"chuẩn\", miễn con nói tự nhiên, tự tin.",
+   "en": "Why do you want to go to grade 1?"
+  },
+  {
+   "hoi": "Con có anh chị em không? Tên là gì?",
+   "goi_y": "Tập nói thêm một câu về anh chị em, ví dụ: \"Em con 3 tuổi, rất đáng yêu.\"",
+   "en": "Do you have any brothers or sisters? What are their names?"
+  },
+  {
+   "hoi": "Sinh nhật con là ngày nào?",
+   "goi_y": "Nếu con chưa nhớ cả ngày, ít nhất nhớ được tháng sinh.",
+   "en": "When is your birthday?"
+  },
+  {
+   "hoi": "Con thích màu gì nhất? Vì sao?",
+   "goi_y": "Câu dễ để con khởi động; khuyến khích con nói thêm lý do.",
+   "en": "What is your favourite colour? Why?"
+  },
+  {
+   "hoi": "Con thích ăn món gì nhất?",
+   "goi_y": "Cho con kể thêm ai nấu món đó, con hay ăn vào lúc nào.",
+   "en": "What is your favourite food?"
+  },
+  {
+   "hoi": "Cuối tuần con thường làm gì cùng bố mẹ?",
+   "goi_y": "Kể 2–3 việc theo thứ tự; cô đánh giá khả năng kể chuyện.",
+   "en": "What do you usually do with your parents at the weekend?"
+  },
+  {
+   "hoi": "Con có bạn thân không? Bạn ấy tên gì?",
+   "goi_y": "Kể thêm một trò con và bạn hay chơi cùng nhau.",
+   "en": "Do you have a best friend? What is their name?"
+  },
+  {
+   "hoi": "Lớn lên con muốn làm nghề gì? Vì sao?",
+   "goi_y": "Nghề gì cũng được; quan trọng là con giải thích được lý do.",
+   "en": "What do you want to be when you grow up? Why?"
+  },
+  {
+   "hoi": "Nếu bạn làm hỏng đồ chơi của con, con sẽ làm gì?",
+   "goi_y": "Câu tình huống: bình tĩnh, nói với bạn hoặc nhờ cô giáo, không đánh bạn.",
+   "en": "If a friend breaks your toy, what will you do?"
+  },
+  {
+   "hoi": "Ở nhà con giúp bố mẹ những việc gì?",
+   "goi_y": "Kể việc cụ thể: dọn đồ chơi, tưới cây, xếp dép. Thể hiện con tự lập.",
+   "en": "How do you help your parents at home?"
+  },
+  {
+   "hoi": "Con hãy đếm từ 1 đến 20.",
+   "goi_y": "Một số trường cho con đếm hoặc đọc số; tập đếm to, rõ, không vội.",
+   "en": "Can you count from 1 to 20?"
+  },
+  {
+   "hoi": "Con kể cho cô nghe về gia đình con.",
+   "goi_y": "Gợi ý: nhà có mấy người, là những ai, con thích làm gì cùng mọi người.",
+   "en": "Tell me about your family."
+  },
+  {
+   "hoi": "Nếu giờ ra chơi không có ai chơi cùng, con sẽ làm gì?",
+   "goi_y": "Khuyến khích con chủ động: \"Con sẽ rủ bạn chơi cùng.\"",
+   "en": "If no one plays with you at break time, what will you do?"
+  }
+ ]
+}

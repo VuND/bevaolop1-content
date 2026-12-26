@@ -1,0 +1,105 @@
+{
+ "mo_ta": "Hình dùng để đếm, cộng trừ, so sánh. ten = tên tiếng Việt (số ít), en = tên tiếng Anh (số nhiều).",
+ "do_vat": [
+  {
+   "hinh": "🍎",
+   "ten": "quả táo",
+   "en": "apples"
+  },
+  {
+   "hinh": "⭐",
+   "ten": "ngôi sao",
+   "en": "stars"
+  },
+  {
+   "hinh": "🐟",
+   "ten": "con cá",
+   "en": "fish"
+  },
+  {
+   "hinh": "🎈",
+   "ten": "quả bóng bay",
+   "en": "balloons"
+  },
+  {
+   "hinh": "🌸",
+   "ten": "bông hoa",
+   "en": "flowers"
+  },
+  {
+   "hinh": "🚗",
+   "ten": "ô tô",
+   "en": "cars"
+  },
+  {
+   "hinh": "🐤",
+   "ten": "con gà con",
+   "en": "chicks"
+  },
+  {
+   "hinh": "🍓",
+   "ten": "quả dâu",
+   "en": "strawberries"
+  },
+  {
+   "hinh": "⚽",
+   "ten": "quả bóng",
+   "en": "balls"
+  },
+  {
+   "hinh": "🦋",
+   "ten": "con bướm",
+   "en": "butterflies"
+  },
+  {
+   "hinh": "🍌",
+   "ten": "quả chuối",
+   "en": "bananas"
+  },
+  {
+   "hinh": "🍊",
+   "ten": "quả cam",
+   "en": "oranges"
+  },
+  {
+   "hinh": "🐞",
+   "ten": "con bọ rùa",
+   "en": "ladybugs"
+  },
+  {
+   "hinh": "🌻",
+   "ten": "bông hoa hướng dương",
+   "en": "sunflowers"
+  },
+  {
+   "hinh": "🐢",
+   "ten": "con rùa",
+   "en": "turtles"
+  },
+  {
+   "hinh": "🍪",
+   "ten": "cái bánh quy",
+   "en": "cookies"
+  },
+  {
+   "hinh": "🦆",
+   "ten": "con vịt",
+   "en": "ducks"
+  },
+  {
+   "hinh": "🚲",
+   "ten": "chiếc xe đạp",
+   "en": "bicycles"
+  },
+  {
+   "hinh": "🍄",
+   "ten": "cây nấm",
+   "en": "mushrooms"
+  },
+  {
+   "hinh": "🐝",
+   "ten": "con ong",
+   "en": "bees"
+  }
+ ]
+}

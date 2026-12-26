@@ -1,0 +1,85 @@
+{
+ "mo_ta": "Màu sắc. en = tên tiếng Anh, vi = tên tiếng Việt, ma = mã màu dạng #rrggbb.",
+ "mau": [
+  {
+   "en": "red",
+   "vi": "đỏ",
+   "ma": "#e63b2e"
+  },
+  {
+   "en": "blue",
+   "vi": "xanh dương",
+   "ma": "#2f6fe0"
+  },
+  {
+   "en": "yellow",
+   "vi": "vàng",
+   "ma": "#f7c600"
+  },
+  {
+   "en": "green",
+   "vi": "xanh lá",
+   "ma": "#27a356"
+  },
+  {
+   "en": "orange",
+   "vi": "cam",
+   "ma": "#ff8a1f"
+  },
+  {
+   "en": "pink",
+   "vi": "hồng",
+   "ma": "#ff79b0"
+  },
+  {
+   "en": "purple",
+   "vi": "tím",
+   "ma": "#8c4fd8"
+  },
+  {
+   "en": "black",
+   "vi": "đen",
+   "ma": "#1d2340"
+  },
+  {
+   "en": "white",
+   "vi": "trắng",
+   "ma": "#ffffff"
+  },
+  {
+   "en": "brown",
+   "vi": "nâu",
+   "ma": "#8b5a2b"
+  },
+  {
+   "en": "gray",
+   "vi": "xám",
+   "ma": "#9aa0a6"
+  },
+  {
+   "en": "light blue",
+   "vi": "xanh da trời",
+   "ma": "#74c0fc"
+  },
+  {
+   "en": "turquoise",
+   "vi": "xanh ngọc",
+   "ma": "#16b8b0"
+  },
+  {
+   "en": "navy",
+   "vi": "xanh tím than",
+   "ma": "#1f2a6b"
+  },
+  {
+   "en": "gold",
+   "vi": "vàng kim",
+   "ma": "#c9a227"
+  },
+  {
+   "en": "beige",
+   "vi": "màu be",
+   "ma": "#e6d2a8"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "mo_ta": "Danh sách file nội dung. Mỗi lần sửa nội dung, tăng version thêm 1 để app biết có bản mới.",
+ "version": 1,
+ "files": [
+  "dem/do-vat-de-dem.json",
+  "dem/nang-cao.json",
+  "cong-tru/truyen-bot-di.json",
+  "cong-tru/hinh-thay-so.json",
+  "cong-tru/loi-van.json",
+  "so-sanh/ten-cac-ban.json",
+  "so-sanh/so-sanh-ba-ban.json",
+  "quy-luat/bo-hinh.json",
+  "hinh/con-vat-xep-hang.json",
+  "khac-loai/nhom-co-ban.json",
+  "khac-loai/nhom-nang-cao.json",
+  "chu-cai/am-dau.json",
+  "chu-cai/chon-van.json",
+  "ghep-van/tieng-de.json",
+  "ghep-van/tieng-kho.json",
+  "tri-nho/hinh-de-nho.json",
+  "tieng-anh/tu-vung.json",
+  "tieng-anh/mau-sac.json",
+  "tieng-anh/co-the.json",
+  "tieng-anh/dong-vat.json",
+  "rung-chuong-vang/cau-hoi.json",
+  "phong-van/cau-hoi.json"
+ ]
+}

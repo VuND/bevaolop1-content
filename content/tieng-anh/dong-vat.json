@@ -1,0 +1,69 @@
+{
+ "mo_ta": "Con vật trong sở thú (mức nâng cao, Đảo tiếng Anh).",
+ "tu": [
+  {
+   "hinh": "🐘",
+   "en": "elephant"
+  },
+  {
+   "hinh": "🐒",
+   "en": "monkey"
+  },
+  {
+   "hinh": "🦁",
+   "en": "lion"
+  },
+  {
+   "hinh": "🐯",
+   "en": "tiger"
+  },
+  {
+   "hinh": "🐰",
+   "en": "rabbit"
+  },
+  {
+   "hinh": "🐸",
+   "en": "frog"
+  },
+  {
+   "hinh": "🐻",
+   "en": "bear"
+  },
+  {
+   "hinh": "🐴",
+   "en": "horse"
+  },
+  {
+   "hinh": "🦒",
+   "en": "giraffe"
+  },
+  {
+   "hinh": "🦓",
+   "en": "zebra"
+  },
+  {
+   "hinh": "🐼",
+   "en": "panda"
+  },
+  {
+   "hinh": "🐨",
+   "en": "koala"
+  },
+  {
+   "hinh": "🦘",
+   "en": "kangaroo"
+  },
+  {
+   "hinh": "🐧",
+   "en": "penguin"
+  },
+  {
+   "hinh": "🦛",
+   "en": "hippo"
+  },
+  {
+   "hinh": "🐊",
+   "en": "crocodile"
+  }
+ ]
+}

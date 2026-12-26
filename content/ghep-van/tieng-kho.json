@@ -1,0 +1,245 @@
+{
+ "mo_ta": "Ghép vần mức nâng cao: tiếng có vần (ví dụ: mèo, hoa, cam, bút). Không dùng tiếng bắt đầu bằng gi hoặc qu.",
+ "tu": [
+  {
+   "hinh": "🐈",
+   "tieng": "mèo",
+   "cum_tu": "con mèo"
+  },
+  {
+   "hinh": "🌸",
+   "tieng": "hoa",
+   "cum_tu": "bông hoa"
+  },
+  {
+   "hinh": "🦀",
+   "tieng": "cua",
+   "cum_tu": "con cua"
+  },
+  {
+   "hinh": "🐻",
+   "tieng": "gấu",
+   "cum_tu": "con gấu"
+  },
+  {
+   "hinh": "🍎",
+   "tieng": "táo",
+   "cum_tu": "quả táo"
+  },
+  {
+   "hinh": "🍊",
+   "tieng": "cam",
+   "cum_tu": "quả cam"
+  },
+  {
+   "hinh": "🍦",
+   "tieng": "kem",
+   "cum_tu": "que kem"
+  },
+  {
+   "hinh": "🐘",
+   "tieng": "voi",
+   "cum_tu": "con voi"
+  },
+  {
+   "hinh": "✏️",
+   "tieng": "bút",
+   "cum_tu": "cái bút"
+  },
+  {
+   "hinh": "📖",
+   "tieng": "sách",
+   "cum_tu": "quyển sách"
+  },
+  {
+   "hinh": "🌧️",
+   "tieng": "mưa",
+   "cum_tu": "trời mưa"
+  },
+  {
+   "hinh": "🐎",
+   "tieng": "ngựa",
+   "cum_tu": "con ngựa"
+  },
+  {
+   "hinh": "🍌",
+   "tieng": "chuối",
+   "cum_tu": "quả chuối"
+  },
+  {
+   "hinh": "🥁",
+   "tieng": "trống",
+   "cum_tu": "cái trống"
+  },
+  {
+   "hinh": "🕯️",
+   "tieng": "nến",
+   "cum_tu": "cây nến"
+  },
+  {
+   "hinh": "🌙",
+   "tieng": "trăng",
+   "cum_tu": "ông trăng"
+  },
+  {
+   "hinh": "⭐",
+   "tieng": "sao",
+   "cum_tu": "ngôi sao"
+  },
+  {
+   "hinh": "⛵",
+   "tieng": "thuyền",
+   "cum_tu": "con thuyền"
+  },
+  {
+   "hinh": "🐁",
+   "tieng": "chuột",
+   "cum_tu": "con chuột"
+  },
+  {
+   "hinh": "🐖",
+   "tieng": "lợn",
+   "cum_tu": "con lợn"
+  },
+  {
+   "hinh": "🦋",
+   "tieng": "bướm",
+   "cum_tu": "con bướm"
+  },
+  {
+   "hinh": "🍉",
+   "tieng": "dưa",
+   "cum_tu": "quả dưa"
+  },
+  {
+   "hinh": "🦆",
+   "tieng": "vịt",
+   "cum_tu": "con vịt"
+  },
+  {
+   "hinh": "🎈",
+   "tieng": "bóng",
+   "cum_tu": "quả bóng"
+  },
+  {
+   "hinh": "🦊",
+   "tieng": "cáo",
+   "cum_tu": "con cáo"
+  },
+  {
+   "hinh": "🐑",
+   "tieng": "cừu",
+   "cum_tu": "con cừu"
+  },
+  {
+   "hinh": "🦌",
+   "tieng": "hươu",
+   "cum_tu": "con hươu"
+  },
+  {
+   "hinh": "🐍",
+   "tieng": "rắn",
+   "cum_tu": "con rắn"
+  },
+  {
+   "hinh": "🐜",
+   "tieng": "kiến",
+   "cum_tu": "con kiến"
+  },
+  {
+   "hinh": "🐿️",
+   "tieng": "sóc",
+   "cum_tu": "con sóc"
+  },
+  {
+   "hinh": "🦚",
+   "tieng": "công",
+   "cum_tu": "con công"
+  },
+  {
+   "hinh": "🦜",
+   "tieng": "vẹt",
+   "cum_tu": "con vẹt"
+  },
+  {
+   "hinh": "🐛",
+   "tieng": "sâu",
+   "cum_tu": "con sâu"
+  },
+  {
+   "hinh": "🐙",
+   "tieng": "mực",
+   "cum_tu": "con mực"
+  },
+  {
+   "hinh": "🐃",
+   "tieng": "trâu",
+   "cum_tu": "con trâu"
+  },
+  {
+   "hinh": "🦷",
+   "tieng": "răng",
+   "cum_tu": "cái răng"
+  },
+  {
+   "hinh": "🔔",
+   "tieng": "chuông",
+   "cum_tu": "cái chuông"
+  },
+  {
+   "hinh": "🧹",
+   "tieng": "chổi",
+   "cum_tu": "cái chổi"
+  },
+  {
+   "hinh": "🚪",
+   "tieng": "cửa",
+   "cum_tu": "cái cửa"
+  },
+  {
+   "hinh": "💡",
+   "tieng": "đèn",
+   "cum_tu": "bóng đèn"
+  },
+  {
+   "hinh": "🍄",
+   "tieng": "nấm",
+   "cum_tu": "cây nấm"
+  },
+  {
+   "hinh": "🌳",
+   "tieng": "cây",
+   "cum_tu": "cái cây"
+  },
+  {
+   "hinh": "🍓",
+   "tieng": "dâu",
+   "cum_tu": "quả dâu"
+  },
+  {
+   "hinh": "🥥",
+   "tieng": "dừa",
+   "cum_tu": "quả dừa"
+  },
+  {
+   "hinh": "🥭",
+   "tieng": "xoài",
+   "cum_tu": "quả xoài"
+  },
+  {
+   "hinh": "☁️",
+   "tieng": "mây",
+   "cum_tu": "đám mây"
+  },
+  {
+   "hinh": "🌾",
+   "tieng": "lúa",
+   "cum_tu": "cây lúa"
+  },
+  {
+   "hinh": "🥢",
+   "tieng": "đũa",
+   "cum_tu": "đôi đũa"
+  }
+ ]
+}

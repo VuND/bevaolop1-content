@@ -1,0 +1,125 @@
+{
+ "mo_ta": "Mức nâng cao: chọn vần ghép với âm đầu. am_dau + van phải đúng bằng tu.",
+ "tu": [
+  {
+   "hinh": "🐱",
+   "tu": "mèo",
+   "am_dau": "m",
+   "van": "èo"
+  },
+  {
+   "hinh": "🐄",
+   "tu": "bò",
+   "am_dau": "b",
+   "van": "ò"
+  },
+  {
+   "hinh": "🍎",
+   "tu": "táo",
+   "am_dau": "t",
+   "van": "áo"
+  },
+  {
+   "hinh": "🐘",
+   "tu": "voi",
+   "am_dau": "v",
+   "van": "oi"
+  },
+  {
+   "hinh": "🥭",
+   "tu": "xoài",
+   "am_dau": "x",
+   "van": "oài"
+  },
+  {
+   "hinh": "🦆",
+   "tu": "vịt",
+   "am_dau": "v",
+   "van": "ịt"
+  },
+  {
+   "hinh": "🐢",
+   "tu": "rùa",
+   "am_dau": "r",
+   "van": "ùa"
+  },
+  {
+   "hinh": "🌸",
+   "tu": "hoa",
+   "am_dau": "h",
+   "van": "oa"
+  },
+  {
+   "hinh": "🐔",
+   "tu": "gà",
+   "am_dau": "g",
+   "van": "à"
+  },
+  {
+   "hinh": "🍐",
+   "tu": "lê",
+   "am_dau": "l",
+   "van": "ê"
+  },
+  {
+   "hinh": "🐻",
+   "tu": "gấu",
+   "am_dau": "g",
+   "van": "ấu"
+  },
+  {
+   "hinh": "🦀",
+   "tu": "cua",
+   "am_dau": "c",
+   "van": "ua"
+  },
+  {
+   "hinh": "🐍",
+   "tu": "rắn",
+   "am_dau": "r",
+   "van": "ắn"
+  },
+  {
+   "hinh": "🍊",
+   "tu": "cam",
+   "am_dau": "c",
+   "van": "am"
+  },
+  {
+   "hinh": "🍦",
+   "tu": "kem",
+   "am_dau": "k",
+   "van": "em"
+  },
+  {
+   "hinh": "⭐",
+   "tu": "sao",
+   "am_dau": "s",
+   "van": "ao"
+  },
+  {
+   "hinh": "🐷",
+   "tu": "lợn",
+   "am_dau": "l",
+   "van": "ợn"
+  },
+  {
+   "hinh": "🐜",
+   "tu": "kiến",
+   "am_dau": "k",
+   "van": "iến"
+  },
+  {
+   "hinh": "🦌",
+   "tu": "hươu",
+   "am_dau": "h",
+   "van": "ươu"
+  },
+  {
+   "hinh": "🎈",
+   "tu": "bóng",
+   "am_dau": "b",
+   "van": "óng"
+  }
+ ]
+}

@@ -1,0 +1,1461 @@
+{
+ "mo_ta": "Câu hỏi Rung chuông vàng: 1 đáp án đúng và 2 đáp án sai. hinh = 1 emoji minh hoạ.",
+ "cau_hoi": [
+  {
+   "hoi": "Con gì gáy “ò ó o” mỗi sáng?",
+   "dung": "Con gà trống",
+   "sai_1": "Con mèo",
+   "sai_2": "Con vịt",
+   "hinh": "🐓"
+  },
+  {
+   "hoi": "Con gì kêu “meo meo”?",
+   "dung": "Con mèo",
+   "sai_1": "Con chó",
+   "sai_2": "Con lợn",
+   "hinh": "🐱"
+  },
+  {
+   "hoi": "Con gì sủa “gâu gâu”?",
+   "dung": "Con chó",
+   "sai_1": "Con bò",
+   "sai_2": "Con gà",
+   "hinh": "🐶"
+  },
+  {
+   "hoi": "Con vật nào sống dưới nước?",
+   "dung": "Con cá",
+   "sai_1": "Con mèo",
+   "sai_2": "Con gà",
+   "hinh": "🐟"
+  },
+  {
+   "hoi": "Con vật nào có cái vòi dài?",
+   "dung": "Con voi",
+   "sai_1": "Con hươu",
+   "sai_2": "Con ngựa",
+   "hinh": "🐘"
+  },
+  {
+   "hoi": "Con vật nào có cái cổ rất dài?",
+   "dung": "Hươu cao cổ",
+   "sai_1": "Con voi",
+   "sai_2": "Con thỏ",
+   "hinh": "🦒"
+  },
+  {
+   "hoi": "Con gì có mai cứng và bò rất chậm?",
+   "dung": "Con rùa",
+   "sai_1": "Con thỏ",
+   "sai_2": "Con chim",
+   "hinh": "🐢"
+  },
+  {
+   "hoi": "Con vật nào biết bay?",
+   "dung": "Con chim",
+   "sai_1": "Con cá",
+   "sai_2": "Con mèo",
+   "hinh": "🐦"
+  },
+  {
+   "hoi": "Con ong làm ra gì?",
+   "dung": "Mật ong",
+   "sai_1": "Sữa",
+   "sai_2": "Trứng",
+   "hinh": "🐝"
+  },
+  {
+   "hoi": "Con bò cho chúng ta gì để uống?",
+   "dung": "Sữa",
+   "sai_1": "Mật ong",
+   "sai_2": "Nước cam",
+   "hinh": "🐄"
+  },
+  {
+   "hoi": "Con gà mái đẻ ra gì?",
+   "dung": "Quả trứng",
+   "sai_1": "Cốc sữa",
+   "sai_2": "Cuộn len",
+   "hinh": "🐔"
+  },
+  {
+   "hoi": "Con khỉ thích ăn quả gì nhất?",
+   "dung": "Quả chuối",
+   "sai_1": "Quả ớt",
+   "sai_2": "Quả chanh",
+   "hinh": "🐒"
+  },
+  {
+   "hoi": "Con vật nào được gọi là “chúa sơn lâm”?",
+   "dung": "Con hổ",
+   "sai_1": "Con mèo",
+   "sai_2": "Con thỏ",
+   "hinh": "🐯"
+  },
+  {
+   "hoi": "Con gì nhảy giỏi và có cái túi trước bụng?",
+   "dung": "Chuột túi",
+   "sai_1": "Con gấu",
+   "sai_2": "Con voi",
+   "hinh": "🦘"
+  },
+  {
+   "hoi": "Con sâu bướm lớn lên biến thành con gì?",
+   "dung": "Con bướm",
+   "sai_1": "Con ong",
+   "sai_2": "Con kiến",
+   "hinh": "🦋"
+  },
+  {
+   "hoi": "Con nòng nọc lớn lên thành con gì?",
+   "dung": "Con ếch",
+   "sai_1": "Con cá",
+   "sai_2": "Con rắn",
+   "hinh": "🐸"
+  },
+  {
+   "hoi": "Con vật nào có 8 cái chân?",
+   "dung": "Con nhện",
+   "sai_1": "Con kiến",
+   "sai_2": "Con gà",
+   "hinh": "🕷️"
+  },
+  {
+   "hoi": "Con gà có mấy cái chân?",
+   "dung": "2 chân",
+   "sai_1": "4 chân",
+   "sai_2": "6 chân",
+   "hinh": "🐔"
+  },
+  {
+   "hoi": "Con chó có mấy cái chân?",
+   "dung": "4 chân",
+   "sai_1": "2 chân",
+   "sai_2": "6 chân",
+   "hinh": "🐕"
+  },
+  {
+   "hoi": "Con kiến có mấy cái chân?",
+   "dung": "6 chân",
+   "sai_1": "8 chân",
+   "sai_2": "4 chân",
+   "hinh": "🐜"
+  },
+  {
+   "hoi": "Con vật nào sống ở Bắc Cực, có bộ lông trắng?",
+   "dung": "Gấu Bắc Cực",
+   "sai_1": "Con hổ",
+   "sai_2": "Con khỉ",
+   "hinh": "🐻‍❄️"
+  },
+  {
+   "hoi": "Con cá thở bằng gì?",
+   "dung": "Bằng mang",
+   "sai_1": "Bằng mũi",
+   "sai_2": "Bằng tai",
+   "hinh": "🐠"
+  },
+  {
+   "hoi": "Con trâu giúp bác nông dân làm gì?",
+   "dung": "Cày ruộng",
+   "sai_1": "Bắt chuột",
+   "sai_2": "Trông nhà",
+   "hinh": "🐃"
+  },
+  {
+   "hoi": "Con mèo thích bắt con gì?",
+   "dung": "Con chuột",
+   "sai_1": "Con voi",
+   "sai_2": "Con hổ",
+   "hinh": "🐭"
+  },
+  {
+   "hoi": "Con gì có bộ lông vằn đen trắng như ngựa?",
+   "dung": "Ngựa vằn",
+   "sai_1": "Con bò",
+   "sai_2": "Con dê",
+   "hinh": "🦓"
+  },
+  {
+   "hoi": "Quả gì vỏ xanh, ruột đỏ, ăn mát vào mùa hè?",
+   "dung": "Quả dưa hấu",
+   "sai_1": "Quả chuối",
+   "sai_2": "Quả cam",
+   "hinh": "🍉"
+  },
+  {
+   "hoi": "Quả chuối chín có màu gì?",
+   "dung": "Màu vàng",
+   "sai_1": "Màu tím",
+   "sai_2": "Màu xanh dương",
+   "hinh": "🍌"
+  },
+  {
+   "hoi": "Quả gì vị chua, hay dùng pha nước uống?",
+   "dung": "Quả chanh",
+   "sai_1": "Quả chuối",
+   "sai_2": "Quả na",
+   "hinh": "🍋"
+  },
+  {
+   "hoi": "Cây cần gì để lớn lên?",
+   "dung": "Nước và ánh nắng",
+   "sai_1": "Kẹo ngọt",
+   "sai_2": "Sữa chua",
+   "hinh": "🌱"
+  },
+  {
+   "hoi": "Hoa gì mọc ở đầm ao, lá to tròn, rất thơm?",
+   "dung": "Hoa sen",
+   "sai_1": "Hoa hồng",
+   "sai_2": "Hoa cúc",
+   "hinh": "🪷"
+  },
+  {
+   "hoi": "Hạt gạo có từ cây gì?",
+   "dung": "Cây lúa",
+   "sai_1": "Cây ngô",
+   "sai_2": "Cây chuối",
+   "hinh": "🌾"
+  },
+  {
+   "hoi": "Bánh chưng ngày Tết được gói bằng lá gì?",
+   "dung": "Lá dong",
+   "sai_1": "Lá sen",
+   "sai_2": "Lá bàng",
+   "hinh": "🎍"
+  },
+  {
+   "hoi": "Củ gì màu cam, thỏ rất thích ăn?",
+   "dung": "Củ cà rốt",
+   "sai_1": "Củ khoai tây",
+   "sai_2": "Củ hành",
+   "hinh": "🥕"
+  },
+  {
+   "hoi": "Chúng ta nhìn bằng gì?",
+   "dung": "Đôi mắt",
+   "sai_1": "Đôi tai",
+   "sai_2": "Cái mũi",
+   "hinh": "👀"
+  },
+  {
+   "hoi": "Chúng ta nghe bằng gì?",
+   "dung": "Đôi tai",
+   "sai_1": "Đôi mắt",
+   "sai_2": "Đôi tay",
+   "hinh": "👂"
+  },
+  {
+   "hoi": "Chúng ta ngửi mùi bằng gì?",
+   "dung": "Cái mũi",
+   "sai_1": "Cái miệng",
+   "sai_2": "Cái tai",
+   "hinh": "👃"
+  },
+  {
+   "hoi": "Một bàn tay có mấy ngón?",
+   "dung": "5 ngón",
+   "sai_1": "4 ngón",
+   "sai_2": "10 ngón",
+   "hinh": "✋"
+  },
+  {
+   "hoi": "Hai bàn tay có tất cả mấy ngón?",
+   "dung": "10 ngón",
+   "sai_1": "5 ngón",
+   "sai_2": "8 ngón",
+   "hinh": "🙌"
+  },
+  {
+   "hoi": "Răng giúp chúng ta làm gì?",
+   "dung": "Nhai thức ăn",
+   "sai_1": "Nghe tiếng",
+   "sai_2": "Nhìn đường",
+   "hinh": "🦷"
+  },
+  {
+   "hoi": "Muốn răng chắc khỏe, mỗi ngày con cần làm gì?",
+   "dung": "Đánh răng",
+   "sai_1": "Ăn thật nhiều kẹo",
+   "sai_2": "Thức thật khuya",
+   "hinh": "🪥"
+  },
+  {
+   "hoi": "Trước khi ăn, con cần làm gì?",
+   "dung": "Rửa tay",
+   "sai_1": "Đi ngủ",
+   "sai_2": "Xem tivi",
+   "hinh": "🧼"
+  },
+  {
+   "hoi": "Mẹ của mẹ con gọi là gì?",
+   "dung": "Bà ngoại",
+   "sai_1": "Bà nội",
+   "sai_2": "Cô",
+   "hinh": "👵"
+  },
+  {
+   "hoi": "Bố của bố con gọi là gì?",
+   "dung": "Ông nội",
+   "sai_1": "Ông ngoại",
+   "sai_2": "Chú",
+   "hinh": "👴"
+  },
+  {
+   "hoi": "Mẹ của bố con gọi là gì?",
+   "dung": "Bà nội",
+   "sai_1": "Bà ngoại",
+   "sai_2": "Dì",
+   "hinh": "👵"
+  },
+  {
+   "hoi": "Ai khám và chữa bệnh cho chúng ta?",
+   "dung": "Bác sĩ",
+   "sai_1": "Phi công",
+   "sai_2": "Đầu bếp",
+   "hinh": "🧑‍⚕️"
+  },
+  {
+   "hoi": "Ai dạy các bạn nhỏ học ở trường?",
+   "dung": "Cô giáo, thầy giáo",
+   "sai_1": "Bác sĩ",
+   "sai_2": "Chú bộ đội",
+   "hinh": "🧑‍🏫"
+  },
+  {
+   "hoi": "Ai lái máy bay?",
+   "dung": "Phi công",
+   "sai_1": "Thợ may",
+   "sai_2": "Bác nông dân",
+   "hinh": "✈️"
+  },
+  {
+   "hoi": "Chú lính cứu hỏa làm nhiệm vụ gì?",
+   "dung": "Dập lửa, cứu người",
+   "sai_1": "Nấu ăn",
+   "sai_2": "May quần áo",
+   "hinh": "🚒"
+  },
+  {
+   "hoi": "Ai nấu những món ăn ngon ở nhà hàng?",
+   "dung": "Đầu bếp",
+   "sai_1": "Phi công",
+   "sai_2": "Thợ xây",
+   "hinh": "🧑‍🍳"
+  },
+  {
+   "hoi": "Khi có cháy, cần gọi số điện thoại nào?",
+   "dung": "114",
+   "sai_1": "113",
+   "sai_2": "115",
+   "hinh": "🔥"
+  },
+  {
+   "hoi": "Khi cần xe cấp cứu, cần gọi số nào?",
+   "dung": "115",
+   "sai_1": "114",
+   "sai_2": "113",
+   "hinh": "🚑"
+  },
+  {
+   "hoi": "Đèn giao thông màu gì thì phải dừng lại?",
+   "dung": "Màu đỏ",
+   "sai_1": "Màu xanh",
+   "sai_2": "Màu trắng",
+   "hinh": "🚦"
+  },
+  {
+   "hoi": "Đèn giao thông màu gì thì được đi?",
+   "dung": "Màu xanh",
+   "sai_1": "Màu đỏ",
+   "sai_2": "Màu tím",
+   "hinh": "🚦"
+  },
+  {
+   "hoi": "Ngồi sau xe máy, con phải đội gì?",
+   "dung": "Mũ bảo hiểm",
+   "sai_1": "Mũ len",
+   "sai_2": "Khăn quàng",
+   "hinh": "🛵"
+  },
+  {
+   "hoi": "Đi bộ qua đường, con nên đi ở đâu?",
+   "dung": "Vạch kẻ cho người đi bộ",
+   "sai_1": "Giữa đường",
+   "sai_2": "Chỗ xe đông nhất",
+   "hinh": "🚸"
+  },
+  {
+   "hoi": "Ổ điện rất nguy hiểm, con nên làm gì?",
+   "dung": "Không chạm vào",
+   "sai_1": "Cắm que vào",
+   "sai_2": "Thổi vào",
+   "hinh": "🔌"
+  },
+  {
+   "hoi": "Bị lạc bố mẹ ở siêu thị, con nên làm gì?",
+   "dung": "Nhờ cô nhân viên giúp",
+   "sai_1": "Chạy ra đường",
+   "sai_2": "Đi theo người lạ",
+   "hinh": "🛒"
+  },
+  {
+   "hoi": "Người lạ cho kẹo và rủ đi chơi, con làm gì?",
+   "dung": "Từ chối và báo bố mẹ",
+   "sai_1": "Đi theo ngay",
+   "sai_2": "Nhận kẹo rồi đi",
+   "hinh": "🍬"
+  },
+  {
+   "hoi": "Phương tiện nào đi dưới nước?",
+   "dung": "Tàu thủy",
+   "sai_1": "Ô tô",
+   "sai_2": "Máy bay",
+   "hinh": "🚢"
+  },
+  {
+   "hoi": "Phương tiện nào bay trên trời?",
+   "dung": "Máy bay",
+   "sai_1": "Xe đạp",
+   "sai_2": "Tàu hỏa",
+   "hinh": "✈️"
+  },
+  {
+   "hoi": "Xe đạp có mấy bánh?",
+   "dung": "2 bánh",
+   "sai_1": "3 bánh",
+   "sai_2": "4 bánh",
+   "hinh": "🚲"
+  },
+  {
+   "hoi": "Mặt trời mọc vào buổi nào?",
+   "dung": "Buổi sáng",
+   "sai_1": "Buổi tối",
+   "sai_2": "Nửa đêm",
+   "hinh": "🌅"
+  },
+  {
+   "hoi": "Ban đêm trên bầu trời có gì sáng?",
+   "dung": "Mặt trăng và sao",
+   "sai_1": "Mặt trời",
+   "sai_2": "Cầu vồng",
+   "hinh": "🌙"
+  },
+  {
+   "hoi": "Trời sắp mưa thường có gì?",
+   "dung": "Mây đen",
+   "sai_1": "Cầu vồng",
+   "sai_2": "Nắng to",
+   "hinh": "🌧️"
+  },
+  {
+   "hoi": "Sau cơn mưa, đôi khi trên trời có gì nhiều màu?",
+   "dung": "Cầu vồng",
+   "sai_1": "Tuyết",
+   "sai_2": "Mặt trăng",
+   "hinh": "🌈"
+  },
+  {
+   "hoi": "Nước để trong ngăn đá tủ lạnh sẽ thành gì?",
+   "dung": "Nước đá",
+   "sai_1": "Hơi nước",
+   "sai_2": "Cát",
+   "hinh": "🧊"
+  },
+  {
+   "hoi": "Mùa nào lạnh nhất trong năm?",
+   "dung": "Mùa đông",
+   "sai_1": "Mùa hè",
+   "sai_2": "Mùa thu",
+   "hinh": "❄️"
+  },
+  {
+   "hoi": "Mùa nào nóng nhất trong năm?",
+   "dung": "Mùa hè",
+   "sai_1": "Mùa đông",
+   "sai_2": "Mùa xuân",
+   "hinh": "☀️"
+  },
+  {
+   "hoi": "Ở miền Bắc nước ta, một năm có mấy mùa?",
+   "dung": "4 mùa",
+   "sai_1": "2 mùa",
+   "sai_2": "12 mùa",
+   "hinh": "🍂"
+  },
+  {
+   "hoi": "Trời mưa, con mang gì để không bị ướt?",
+   "dung": "Áo mưa",
+   "sai_1": "Kính râm",
+   "sai_2": "Cái quạt",
+   "hinh": "☔"
+  },
+  {
+   "hoi": "Một tuần có mấy ngày?",
+   "dung": "7 ngày",
+   "sai_1": "5 ngày",
+   "sai_2": "10 ngày",
+   "hinh": "📅"
+  },
+  {
+   "hoi": "Một năm có mấy tháng?",
+   "dung": "12 tháng",
+   "sai_1": "10 tháng",
+   "sai_2": "7 tháng",
+   "hinh": "🗓️"
+  },
+  {
+   "hoi": "Hôm nay là thứ Hai thì ngày mai là thứ mấy?",
+   "dung": "Thứ Ba",
+   "sai_1": "Chủ nhật",
+   "sai_2": "Thứ Năm",
+   "hinh": "📆"
+  },
+  {
+   "hoi": "Hôm nay là thứ Sáu thì hôm qua là thứ mấy?",
+   "dung": "Thứ Năm",
+   "sai_1": "Thứ Bảy",
+   "sai_2": "Thứ Hai",
+   "hinh": "📆"
+  },
+  {
+   "hoi": "Thủ đô của nước Việt Nam là thành phố nào?",
+   "dung": "Hà Nội",
+   "sai_1": "TP Hồ Chí Minh",
+   "sai_2": "Đà Nẵng",
+   "hinh": "🏛️"
+  },
+  {
+   "hoi": "Lá cờ Việt Nam có màu gì?",
+   "dung": "Nền đỏ, sao vàng",
+   "sai_1": "Nền xanh, sao trắng",
+   "sai_2": "Nền vàng, sao đỏ",
+   "hinh": "🇻🇳"
+  },
+  {
+   "hoi": "Tết Trung thu, các bạn nhỏ thường rước gì?",
+   "dung": "Đèn ông sao",
+   "sai_1": "Cây thông Noel",
+   "sai_2": "Quả bóng bay",
+   "hinh": "🏮"
+  },
+  {
+   "hoi": "Tết Nguyên đán, nhiều gia đình gói bánh gì?",
+   "dung": "Bánh chưng",
+   "sai_1": "Bánh pizza",
+   "sai_2": "Bánh kem",
+   "hinh": "🧧"
+  },
+  {
+   "hoi": "Tết Trung thu vào ngày nào?",
+   "dung": "Rằm tháng Tám âm lịch",
+   "sai_1": "Mùng 1 tháng Giêng",
+   "sai_2": "Ngày 1 tháng 6",
+   "hinh": "🌕"
+  },
+  {
+   "hoi": "Ngày Quốc tế Thiếu nhi là ngày nào?",
+   "dung": "Ngày 1 tháng 6",
+   "sai_1": "Ngày 8 tháng 3",
+   "sai_2": "Ngày 20 tháng 11",
+   "hinh": "🎈"
+  },
+  {
+   "hoi": "Ngày Nhà giáo Việt Nam là ngày nào?",
+   "dung": "Ngày 20 tháng 11",
+   "sai_1": "Ngày 1 tháng 6",
+   "sai_2": "Ngày 2 tháng 9",
+   "hinh": "💐"
+  },
+  {
+   "hoi": "Ngày 8 tháng 3 là ngày của ai?",
+   "dung": "Bà, mẹ và chị em phụ nữ",
+   "sai_1": "Các bạn thiếu nhi",
+   "sai_2": "Các chú bộ đội",
+   "hinh": "🌷"
+  },
+  {
+   "hoi": "Hình tam giác có mấy cạnh?",
+   "dung": "3 cạnh",
+   "sai_1": "4 cạnh",
+   "sai_2": "5 cạnh",
+   "hinh": "🔺"
+  },
+  {
+   "hoi": "Hình vuông có mấy cạnh?",
+   "dung": "4 cạnh",
+   "sai_1": "3 cạnh",
+   "sai_2": "6 cạnh",
+   "hinh": "🟥"
+  },
+  {
+   "hoi": "Trộn màu vàng với màu xanh dương được màu gì?",
+   "dung": "Màu xanh lá",
+   "sai_1": "Màu đỏ",
+   "sai_2": "Màu tím",
+   "hinh": "🎨"
+  },
+  {
+   "hoi": "Trộn màu đỏ với màu trắng được màu gì?",
+   "dung": "Màu hồng",
+   "sai_1": "Màu đen",
+   "sai_2": "Màu xanh",
+   "hinh": "🎨"
+  },
+  {
+   "hoi": "Lá cây thường có màu gì?",
+   "dung": "Màu xanh lá",
+   "sai_1": "Màu tím",
+   "sai_2": "Màu đen",
+   "hinh": "🍃"
+  },
+  {
+   "hoi": "Số nào lớn nhất: 3, 8, 5?",
+   "dung": "Số 8",
+   "sai_1": "Số 3",
+   "sai_2": "Số 5",
+   "hinh": "🔢"
+  },
+  {
+   "hoi": "Số nào bé nhất: 6, 2, 9?",
+   "dung": "Số 2",
+   "sai_1": "Số 6",
+   "sai_2": "Số 9",
+   "hinh": "🔢"
+  },
+  {
+   "hoi": "Dùng gì để xoá vết bút chì?",
+   "dung": "Cục tẩy",
+   "sai_1": "Cái kéo",
+   "sai_2": "Hồ dán",
+   "hinh": "✏️"
+  },
+  {
+   "hoi": "Dùng gì để cắt giấy?",
+   "dung": "Cái kéo",
+   "sai_1": "Cục tẩy",
+   "sai_2": "Thước kẻ",
+   "hinh": "✂️"
+  },
+  {
+   "hoi": "Dùng gì để kẻ đường thẳng?",
+   "dung": "Thước kẻ",
+   "sai_1": "Hồ dán",
+   "sai_2": "Cục tẩy",
+   "hinh": "📏"
+  },
+  {
+   "hoi": "Cặp sách dùng để làm gì?",
+   "dung": "Đựng sách vở",
+   "sai_1": "Đội lên đầu",
+   "sai_2": "Đựng nước",
+   "hinh": "🎒"
+  },
+  {
+   "hoi": "Ăn bánh kẹo xong, vỏ bánh con bỏ vào đâu?",
+   "dung": "Thùng rác",
+   "sai_1": "Gầm bàn",
+   "sai_2": "Ngoài đường",
+   "hinh": "🗑️"
+  },
+  {
+   "hoi": "Khi được người lớn cho quà, con nói gì?",
+   "dung": "Con cảm ơn ạ",
+   "sai_1": "Không nói gì",
+   "sai_2": "Cho con thêm nữa",
+   "hinh": "🎁"
+  },
+  {
+   "hoi": "Khi làm sai, con nên nói gì?",
+   "dung": "Con xin lỗi ạ",
+   "sai_1": "Không phải tại con",
+   "sai_2": "Kệ con",
+   "hinh": "🙏"
+  },
+  {
+   "hoi": "Gặp thầy cô ở trường, con làm gì?",
+   "dung": "Chào hỏi lễ phép",
+   "sai_1": "Quay đi chỗ khác",
+   "sai_2": "Chạy trốn",
+   "hinh": "🙋"
+  },
+  {
+   "hoi": "Dùng nước xong, con làm gì với vòi nước?",
+   "dung": "Khoá lại cho đỡ phí",
+   "sai_1": "Để nước chảy",
+   "sai_2": "Mở to hơn",
+   "hinh": "🚰"
+  },
+  {
+   "hoi": "Muốn khỏe mạnh, con nên ăn nhiều gì?",
+   "dung": "Rau xanh và hoa quả",
+   "sai_1": "Kẹo và bim bim",
+   "sai_2": "Nước ngọt",
+   "hinh": "🥦"
+  },
+  {
+   "hoi": "Ăn nhiều kẹo mà không đánh răng dễ bị gì?",
+   "dung": "Sâu răng",
+   "sai_1": "Cao lớn hơn",
+   "sai_2": "Mắt sáng hơn",
+   "hinh": "🍭"
+  },
+  {
+   "hoi": "Cái gì dùng để xem giờ?",
+   "dung": "Đồng hồ",
+   "sai_1": "Cái thìa",
+   "sai_2": "Cái gối",
+   "hinh": "⏰"
+  },
+  {
+   "hoi": "Cái gì dùng để gọi điện thoại?",
+   "dung": "Điện thoại",
+   "sai_1": "Cái bát",
+   "sai_2": "Bút chì",
+   "hinh": "📱"
+  },
+  {
+   "hoi": "Tủ lạnh dùng để làm gì?",
+   "dung": "Giữ thức ăn tươi lạnh",
+   "sai_1": "Nấu cơm",
+   "sai_2": "Giặt quần áo",
+   "hinh": "🧊"
+  },
+  {
+   "hoi": "Mỗi tối, trẻ em nên đi ngủ lúc nào?",
+   "dung": "Sớm, để sáng dậy khỏe",
+   "sai_1": "Thật khuya",
+   "sai_2": "Không cần ngủ",
+   "hinh": "🛌"
+  },
+  {
+   "hoi": "Con gì kêu “ụt ịt”?",
+   "dung": "Con lợn",
+   "sai_1": "Con gà",
+   "sai_2": "Con mèo",
+   "hinh": "🐷"
+  },
+  {
+   "hoi": "Con gì kêu “quạc quạc”?",
+   "dung": "Con vịt",
+   "sai_1": "Con chó",
+   "sai_2": "Con bò",
+   "hinh": "🦆"
+  },
+  {
+   "hoi": "Con gì kêu “be be”?",
+   "dung": "Con dê",
+   "sai_1": "Con gà",
+   "sai_2": "Con chó",
+   "hinh": "🐐"
+  },
+  {
+   "hoi": "Con gì kêu “ộp ộp”?",
+   "dung": "Con ếch",
+   "sai_1": "Con mèo",
+   "sai_2": "Con lợn",
+   "hinh": "🐸"
+  },
+  {
+   "hoi": "Con vật nào có bộ bờm dài quanh cổ?",
+   "dung": "Sư tử",
+   "sai_1": "Con thỏ",
+   "sai_2": "Con voi",
+   "hinh": "🦁"
+  },
+  {
+   "hoi": "Con thỏ có đôi tai như thế nào?",
+   "dung": "Dài",
+   "sai_1": "Rất ngắn",
+   "sai_2": "Không có tai",
+   "hinh": "🐰"
+  },
+  {
+   "hoi": "Con vật nào có chiếc đuôi xòe rất đẹp, nhiều màu?",
+   "dung": "Con công",
+   "sai_1": "Con gà con",
+   "sai_2": "Con chuột",
+   "hinh": "🦚"
+  },
+  {
+   "hoi": "Con gì giăng tơ để bắt mồi?",
+   "dung": "Con nhện",
+   "sai_1": "Con ong",
+   "sai_2": "Con mèo",
+   "hinh": "🕸️"
+  },
+  {
+   "hoi": "Con vật nào to lớn nhất sống dưới biển?",
+   "dung": "Cá voi",
+   "sai_1": "Con tôm",
+   "sai_2": "Con cua",
+   "hinh": "🐳"
+  },
+  {
+   "hoi": "Con cua có mấy cái càng?",
+   "dung": "2 càng",
+   "sai_1": "1 càng",
+   "sai_2": "5 càng",
+   "hinh": "🦀"
+  },
+  {
+   "hoi": "Con cá dùng gì để bơi?",
+   "dung": "Vây và đuôi",
+   "sai_1": "Đôi chân",
+   "sai_2": "Đôi cánh",
+   "hinh": "🐟"
+  },
+  {
+   "hoi": "Con chim thường làm tổ ở đâu?",
+   "dung": "Trên cây",
+   "sai_1": "Dưới nước",
+   "sai_2": "Trong tủ lạnh",
+   "hinh": "🐦"
+  },
+  {
+   "hoi": "Con gà con nở ra từ đâu?",
+   "dung": "Quả trứng",
+   "sai_1": "Bông hoa",
+   "sai_2": "Củ khoai",
+   "hinh": "🐣"
+  },
+  {
+   "hoi": "Con vật nào ngủ ban ngày, đi kiếm ăn ban đêm, có đôi mắt to tròn?",
+   "dung": "Con cú mèo",
+   "sai_1": "Con gà trống",
+   "sai_2": "Con bò",
+   "hinh": "🦉"
+  },
+  {
+   "hoi": "Con lạc đà sống ở đâu?",
+   "dung": "Sa mạc",
+   "sai_1": "Dưới biển",
+   "sai_2": "Bắc Cực",
+   "hinh": "🐪"
+  },
+  {
+   "hoi": "Chim cánh cụt sống ở nơi như thế nào?",
+   "dung": "Rất lạnh, có băng tuyết",
+   "sai_1": "Rất nóng, khô cằn",
+   "sai_2": "Trong rừng rậm",
+   "hinh": "🐧"
+  },
+  {
+   "hoi": "Con gì bò chậm, mang cái vỏ xoắn trên lưng?",
+   "dung": "Ốc sên",
+   "sai_1": "Con thỏ",
+   "sai_2": "Con ngựa",
+   "hinh": "🐌"
+  },
+  {
+   "hoi": "Con ong sống ở đâu?",
+   "dung": "Trong tổ ong",
+   "sai_1": "Dưới nước",
+   "sai_2": "Trong hang chuột",
+   "hinh": "🐝"
+  },
+  {
+   "hoi": "Con vật nào có sừng mọc trên mũi?",
+   "dung": "Tê giác",
+   "sai_1": "Con mèo",
+   "sai_2": "Con gà",
+   "hinh": "🦏"
+  },
+  {
+   "hoi": "Con vật nào hay leo trèo, đu trên cành cây?",
+   "dung": "Con khỉ",
+   "sai_1": "Con cá",
+   "sai_2": "Con rùa",
+   "hinh": "🐒"
+  },
+  {
+   "hoi": "Con vật nào hay được nuôi để trông nhà?",
+   "dung": "Con chó",
+   "sai_1": "Con cá vàng",
+   "sai_2": "Con gà con",
+   "hinh": "🐕"
+  },
+  {
+   "hoi": "Con ngựa thích ăn gì?",
+   "dung": "Cỏ",
+   "sai_1": "Kẹo",
+   "sai_2": "Bánh mì kẹp thịt",
+   "hinh": "🐴"
+  },
+  {
+   "hoi": "Con vật nào có lông đen trắng và rất thích ăn tre?",
+   "dung": "Gấu trúc",
+   "sai_1": "Con hổ",
+   "sai_2": "Con voi",
+   "hinh": "🐼"
+  },
+  {
+   "hoi": "Quả gì có nhiều múi, vỏ màu cam?",
+   "dung": "Quả cam",
+   "sai_1": "Quả chuối",
+   "sai_2": "Quả dưa hấu",
+   "hinh": "🍊"
+  },
+  {
+   "hoi": "Quả gì có vỏ cứng, bên trong có nước ngọt mát?",
+   "dung": "Quả dừa",
+   "sai_1": "Quả dâu",
+   "sai_2": "Quả nho",
+   "hinh": "🥥"
+  },
+  {
+   "hoi": "Quả dâu tây chín có màu gì?",
+   "dung": "Màu đỏ",
+   "sai_1": "Màu xanh dương",
+   "sai_2": "Màu đen",
+   "hinh": "🍓"
+  },
+  {
+   "hoi": "Quả gì mọc thành chùm, có màu tím hoặc xanh?",
+   "dung": "Quả nho",
+   "sai_1": "Quả dưa hấu",
+   "sai_2": "Quả dừa",
+   "hinh": "🍇"
+  },
+  {
+   "hoi": "Củ khoai tây mọc ở đâu?",
+   "dung": "Dưới đất",
+   "sai_1": "Trên ngọn cây",
+   "sai_2": "Dưới biển",
+   "hinh": "🥔"
+  },
+  {
+   "hoi": "Hoa gì to, màu vàng, luôn hướng về phía mặt trời?",
+   "dung": "Hoa hướng dương",
+   "sai_1": "Hoa sen",
+   "sai_2": "Hoa hồng",
+   "hinh": "🌻"
+  },
+  {
+   "hoi": "Hoa gì màu hồng, nở vào dịp Tết ở miền Bắc?",
+   "dung": "Hoa đào",
+   "sai_1": "Hoa sen",
+   "sai_2": "Hoa hướng dương",
+   "hinh": "🌸"
+  },
+  {
+   "hoi": "Hoa gì màu vàng, nở vào dịp Tết ở miền Nam?",
+   "dung": "Hoa mai",
+   "sai_1": "Hoa đào",
+   "sai_2": "Hoa sen",
+   "hinh": "🌼"
+  },
+  {
+   "hoi": "Bánh mì được làm từ gì?",
+   "dung": "Bột mì",
+   "sai_1": "Đất sét",
+   "sai_2": "Lá cây",
+   "hinh": "🍞"
+  },
+  {
+   "hoi": "Sữa chua được làm từ gì?",
+   "dung": "Sữa",
+   "sai_1": "Nước ngọt",
+   "sai_2": "Rau xanh",
+   "hinh": "🥛"
+  },
+  {
+   "hoi": "Nồi cơm điện dùng để làm gì?",
+   "dung": "Nấu cơm",
+   "sai_1": "Giặt quần áo",
+   "sai_2": "Xem phim",
+   "hinh": "🍚"
+  },
+  {
+   "hoi": "Cây xương rồng mọc nhiều ở đâu?",
+   "dung": "Sa mạc",
+   "sai_1": "Dưới biển",
+   "sai_2": "Bắc Cực",
+   "hinh": "🌵"
+  },
+  {
+   "hoi": "Tết Trung thu, các bạn nhỏ thường ăn bánh gì?",
+   "dung": "Bánh trung thu",
+   "sai_1": "Bánh chưng",
+   "sai_2": "Bánh mì",
+   "hinh": "🌕"
+  },
+  {
+   "hoi": "Chúng ta nếm vị ngọt, vị mặn bằng gì?",
+   "dung": "Cái lưỡi",
+   "sai_1": "Cái tai",
+   "sai_2": "Bàn tay",
+   "hinh": "👅"
+  },
+  {
+   "hoi": "Chúng ta đi lại bằng gì?",
+   "dung": "Đôi chân",
+   "sai_1": "Đôi tai",
+   "sai_2": "Cái mũi",
+   "hinh": "🦵"
+  },
+  {
+   "hoi": "Một bàn chân có mấy ngón?",
+   "dung": "5 ngón",
+   "sai_1": "3 ngón",
+   "sai_2": "10 ngón",
+   "hinh": "🦶"
+  },
+  {
+   "hoi": "Tóc mọc ở đâu trên cơ thể?",
+   "dung": "Trên đầu",
+   "sai_1": "Ở bàn chân",
+   "sai_2": "Trong miệng",
+   "hinh": "👧"
+  },
+  {
+   "hoi": "Khi ho hoặc hắt hơi, con nên làm gì?",
+   "dung": "Che miệng bằng khuỷu tay",
+   "sai_1": "Hắt hơi vào bạn",
+   "sai_2": "Không cần làm gì",
+   "hinh": "🤧"
+  },
+  {
+   "hoi": "Sau khi đi vệ sinh, con cần làm gì?",
+   "dung": "Rửa tay với xà phòng",
+   "sai_1": "Ăn kẹo ngay",
+   "sai_2": "Chạy đi chơi luôn",
+   "hinh": "🚻"
+  },
+  {
+   "hoi": "Mỗi ngày con nên uống gì nhiều nhất?",
+   "dung": "Nước lọc",
+   "sai_1": "Nước ngọt có ga",
+   "sai_2": "Trà sữa",
+   "hinh": "💧"
+  },
+  {
+   "hoi": "Đi chơi dưới trời nắng to, con nên đội gì?",
+   "dung": "Mũ, nón",
+   "sai_1": "Mũ bơi",
+   "sai_2": "Không cần đội gì",
+   "hinh": "🧢"
+  },
+  {
+   "hoi": "Khi bị đau ốm, con nên làm gì?",
+   "dung": "Báo bố mẹ để đi khám",
+   "sai_1": "Giấu đi không nói",
+   "sai_2": "Ăn thật nhiều kẹo",
+   "hinh": "🤒"
+  },
+  {
+   "hoi": "Tập thể dục mỗi ngày giúp con thế nào?",
+   "dung": "Khỏe mạnh hơn",
+   "sai_1": "Hay ốm hơn",
+   "sai_2": "Buồn ngủ cả ngày",
+   "hinh": "🤸"
+  },
+  {
+   "hoi": "Xem ti vi, điện thoại quá lâu sẽ làm hại gì?",
+   "dung": "Hại mắt",
+   "sai_1": "Mắt sáng hơn",
+   "sai_2": "Cao lớn hơn",
+   "hinh": "📺"
+  },
+  {
+   "hoi": "Con nên tắm rửa bao lâu một lần?",
+   "dung": "Hằng ngày",
+   "sai_1": "Một tháng một lần",
+   "sai_2": "Không bao giờ",
+   "hinh": "🛁"
+  },
+  {
+   "hoi": "Bố của mẹ con gọi là gì?",
+   "dung": "Ông ngoại",
+   "sai_1": "Ông nội",
+   "sai_2": "Chú",
+   "hinh": "👴"
+  },
+  {
+   "hoi": "Em trai của bố con gọi là gì?",
+   "dung": "Chú",
+   "sai_1": "Cậu",
+   "sai_2": "Dì",
+   "hinh": "👨"
+  },
+  {
+   "hoi": "Em gái của mẹ con gọi là gì?",
+   "dung": "Dì",
+   "sai_1": "Cô",
+   "sai_2": "Chú",
+   "hinh": "👩"
+  },
+  {
+   "hoi": "Ai mang thư, mang hàng đến tận nhà?",
+   "dung": "Người đưa thư, giao hàng",
+   "sai_1": "Bác sĩ",
+   "sai_2": "Phi công",
+   "hinh": "📮"
+  },
+  {
+   "hoi": "Ai trồng lúa, trồng rau?",
+   "dung": "Bác nông dân",
+   "sai_1": "Phi công",
+   "sai_2": "Thợ cắt tóc",
+   "hinh": "🧑‍🌾"
+  },
+  {
+   "hoi": "Ai giữ trật tự, an toàn trên đường phố?",
+   "dung": "Chú cảnh sát giao thông",
+   "sai_1": "Đầu bếp",
+   "sai_2": "Ca sĩ",
+   "hinh": "👮"
+  },
+  {
+   "hoi": "Ai cắt tóc cho chúng ta?",
+   "dung": "Thợ cắt tóc",
+   "sai_1": "Bác sĩ",
+   "sai_2": "Thợ xây",
+   "hinh": "💇"
+  },
+  {
+   "hoi": "Ai xây nhà?",
+   "dung": "Thợ xây",
+   "sai_1": "Phi công",
+   "sai_2": "Cô giáo",
+   "hinh": "👷"
+  },
+  {
+   "hoi": "Ai đi thuyền ra biển đánh cá?",
+   "dung": "Ngư dân",
+   "sai_1": "Phi công",
+   "sai_2": "Thợ may",
+   "hinh": "🎣"
+  },
+  {
+   "hoi": "Nha sĩ chữa bệnh gì?",
+   "dung": "Bệnh về răng",
+   "sai_1": "Sửa ô tô",
+   "sai_2": "Cắt tóc",
+   "hinh": "🦷"
+  },
+  {
+   "hoi": "Ai may quần áo?",
+   "dung": "Thợ may",
+   "sai_1": "Thợ xây",
+   "sai_2": "Bác lái xe",
+   "hinh": "🧵"
+  },
+  {
+   "hoi": "Ai chăm sóc và dạy các bạn ở trường mầm non?",
+   "dung": "Cô giáo mầm non",
+   "sai_1": "Phi công",
+   "sai_2": "Thợ xây",
+   "hinh": "🏫"
+  },
+  {
+   "hoi": "Khi cần công an giúp đỡ, gọi số điện thoại nào?",
+   "dung": "113",
+   "sai_1": "114",
+   "sai_2": "115",
+   "hinh": "☎️"
+  },
+  {
+   "hoi": "Con có được chơi gần ao, hồ một mình không?",
+   "dung": "Không, rất nguy hiểm",
+   "sai_1": "Có, chơi thoải mái",
+   "sai_2": "Chỉ buổi tối",
+   "hinh": "🌊"
+  },
+  {
+   "hoi": "Ngồi trên ô tô, con cần làm gì?",
+   "dung": "Thắt dây an toàn",
+   "sai_1": "Thò đầu ra cửa sổ",
+   "sai_2": "Đứng nhảy trên ghế",
+   "hinh": "🚗"
+  },
+  {
+   "hoi": "Dao, kéo nhọn ở nhà, con nên làm gì?",
+   "dung": "Không tự ý cầm chơi",
+   "sai_1": "Cầm chạy nhảy",
+   "sai_2": "Ném cho bạn",
+   "hinh": "🔪"
+  },
+  {
+   "hoi": "Khi bếp đang nấu, con nên làm gì?",
+   "dung": "Không lại gần nghịch",
+   "sai_1": "Bật tắt cho vui",
+   "sai_2": "Thò tay vào lửa",
+   "hinh": "🍳"
+  },
+  {
+   "hoi": "Thuốc của người lớn, con có được tự uống không?",
+   "dung": "Không, phải hỏi bố mẹ",
+   "sai_1": "Có, uống như kẹo",
+   "sai_2": "Uống thật nhiều",
+   "hinh": "💊"
+  },
+  {
+   "hoi": "Khi bạn đang nói, con nên làm gì?",
+   "dung": "Lắng nghe, không ngắt lời",
+   "sai_1": "Nói to át bạn",
+   "sai_2": "Bịt tai lại",
+   "hinh": "🗣️"
+  },
+  {
+   "hoi": "Muốn mượn đồ của bạn, con nói thế nào?",
+   "dung": "Cho tớ mượn nhé?",
+   "sai_1": "Giật lấy luôn",
+   "sai_2": "Lấy mà không hỏi",
+   "hinh": "🤝"
+  },
+  {
+   "hoi": "Gặp ông bà, người lớn tuổi, con nên làm gì?",
+   "dung": "Khoanh tay chào hỏi",
+   "sai_1": "Lờ đi",
+   "sai_2": "Lè lưỡi trêu",
+   "hinh": "🙇"
+  },
+  {
+   "hoi": "Chơi đồ chơi xong, con làm gì?",
+   "dung": "Cất gọn vào chỗ cũ",
+   "sai_1": "Vứt lung tung",
+   "sai_2": "Ném đi",
+   "hinh": "🧸"
+  },
+  {
+   "hoi": "Ăn cơm xong, con nên làm gì?",
+   "dung": "Cất bát và lau miệng",
+   "sai_1": "Chạy nhảy ngay",
+   "sai_2": "Bỏ bát tại chỗ",
+   "hinh": "🍽️"
+  },
+  {
+   "hoi": "Trong lớp muốn phát biểu, con làm gì?",
+   "dung": "Giơ tay xin phép",
+   "sai_1": "Hét thật to",
+   "sai_2": "Đứng lên bàn",
+   "hinh": "🙋"
+  },
+  {
+   "hoi": "Thấy bạn buồn, con nên làm gì?",
+   "dung": "Hỏi han, an ủi bạn",
+   "sai_1": "Trêu bạn",
+   "sai_2": "Mặc kệ bạn",
+   "hinh": "🤗"
+  },
+  {
+   "hoi": "Ra khỏi phòng, con nên làm gì với đèn và quạt?",
+   "dung": "Tắt đi cho tiết kiệm",
+   "sai_1": "Bật suốt đêm",
+   "sai_2": "Bật to hơn",
+   "hinh": "💡"
+  },
+  {
+   "hoi": "Cầu vồng có mấy màu?",
+   "dung": "7 màu",
+   "sai_1": "2 màu",
+   "sai_2": "20 màu",
+   "hinh": "🌈"
+  },
+  {
+   "hoi": "Trời có sấm sét, con nên làm gì?",
+   "dung": "Vào trong nhà",
+   "sai_1": "Đứng dưới gốc cây to",
+   "sai_2": "Ra đồng chạy chơi",
+   "hinh": "⛈️"
+  },
+  {
+   "hoi": "Mặt trời lặn vào buổi nào?",
+   "dung": "Buổi chiều tối",
+   "sai_1": "Buổi sáng sớm",
+   "sai_2": "Buổi trưa",
+   "hinh": "🌇"
+  },
+  {
+   "hoi": "Chúng ta đang sống trên hành tinh nào?",
+   "dung": "Trái Đất",
+   "sai_1": "Mặt Trăng",
+   "sai_2": "Mặt Trời",
+   "hinh": "🌏"
+  },
+  {
+   "hoi": "Gió thổi mạnh làm cái gì bay lên cao?",
+   "dung": "Con diều",
+   "sai_1": "Hòn đá",
+   "sai_2": "Cái bàn",
+   "hinh": "🌬️"
+  },
+  {
+   "hoi": "Nước biển có vị gì?",
+   "dung": "Mặn",
+   "sai_1": "Ngọt",
+   "sai_2": "Cay",
+   "hinh": "🏖️"
+  },
+  {
+   "hoi": "Tuyết có màu gì?",
+   "dung": "Màu trắng",
+   "sai_1": "Màu đỏ",
+   "sai_2": "Màu đen",
+   "hinh": "⛄"
+  },
+  {
+   "hoi": "Một ngày có buổi sáng, buổi trưa, buổi chiều và buổi gì?",
+   "dung": "Buổi tối",
+   "sai_1": "Mùa hè",
+   "sai_2": "Thứ Hai",
+   "hinh": "🌃"
+  },
+  {
+   "hoi": "Hôm nay là Chủ nhật thì ngày mai là thứ mấy?",
+   "dung": "Thứ Hai",
+   "sai_1": "Thứ Bảy",
+   "sai_2": "Thứ Ba",
+   "hinh": "📆"
+  },
+  {
+   "hoi": "Một ngày có bao nhiêu giờ?",
+   "dung": "24 giờ",
+   "sai_1": "10 giờ",
+   "sai_2": "100 giờ",
+   "hinh": "🕐"
+  },
+  {
+   "hoi": "Mùa nào cây cối đâm chồi nảy lộc?",
+   "dung": "Mùa xuân",
+   "sai_1": "Mùa đông",
+   "sai_2": "Mùa thu",
+   "hinh": "🌿"
+  },
+  {
+   "hoi": "Cái gì chiếu sáng và sưởi ấm Trái Đất?",
+   "dung": "Mặt Trời",
+   "sai_1": "Mặt Trăng",
+   "sai_2": "Đám mây",
+   "hinh": "🌞"
+  },
+  {
+   "hoi": "Núi lửa phun ra gì?",
+   "dung": "Dung nham nóng",
+   "sai_1": "Kem lạnh",
+   "sai_2": "Nước ngọt",
+   "hinh": "🌋"
+  },
+  {
+   "hoi": "Nước đun sôi thì như thế nào?",
+   "dung": "Rất nóng, bốc hơi",
+   "sai_1": "Lạnh buốt",
+   "sai_2": "Đóng băng",
+   "hinh": "♨️"
+  },
+  {
+   "hoi": "Ngày Quốc khánh nước Việt Nam là ngày nào?",
+   "dung": "Ngày 2 tháng 9",
+   "sai_1": "Ngày 1 tháng 6",
+   "sai_2": "Ngày 20 tháng 11",
+   "hinh": "🎆"
+  },
+  {
+   "hoi": "Tết Nguyên đán, trẻ em thường được người lớn mừng gì?",
+   "dung": "Tiền lì xì",
+   "sai_1": "Bánh trung thu",
+   "sai_2": "Quả bóng bay",
+   "hinh": "🧧"
+  },
+  {
+   "hoi": "Múa lân thường có vào dịp nào?",
+   "dung": "Dịp Tết và Trung thu",
+   "sai_1": "Khi đi khám bệnh",
+   "sai_2": "Khi đi ngủ",
+   "hinh": "🥁"
+  },
+  {
+   "hoi": "Áo dài là trang phục truyền thống của nước nào?",
+   "dung": "Việt Nam",
+   "sai_1": "Nhật Bản",
+   "sai_2": "Mỹ",
+   "hinh": "👗"
+  },
+  {
+   "hoi": "Năm Tý là năm con gì?",
+   "dung": "Con chuột",
+   "sai_1": "Con trâu",
+   "sai_2": "Con rồng",
+   "hinh": "🐀"
+  },
+  {
+   "hoi": "Phở là món ăn nổi tiếng của nước nào?",
+   "dung": "Việt Nam",
+   "sai_1": "Pháp",
+   "sai_2": "Hàn Quốc",
+   "hinh": "🍜"
+  },
+  {
+   "hoi": "Hồ Gươm (hồ Hoàn Kiếm) ở thành phố nào?",
+   "dung": "Hà Nội",
+   "sai_1": "Đà Nẵng",
+   "sai_2": "Cần Thơ",
+   "hinh": "🏞️"
+  },
+  {
+   "hoi": "Ngày Tết, mọi người thường chúc nhau điều gì?",
+   "dung": "Năm mới vui vẻ, mạnh khỏe",
+   "sai_1": "Chúc ngủ ngon",
+   "sai_2": "Tạm biệt nhé",
+   "hinh": "🎊"
+  },
+  {
+   "hoi": "Hình chữ nhật có mấy cạnh?",
+   "dung": "4 cạnh",
+   "sai_1": "3 cạnh",
+   "sai_2": "5 cạnh",
+   "hinh": "🟦"
+  },
+  {
+   "hoi": "Hình tròn có cạnh thẳng nào không?",
+   "dung": "Không có cạnh thẳng",
+   "sai_1": "Có 4 cạnh",
+   "sai_2": "Có 3 cạnh",
+   "hinh": "⚪"
+  },
+  {
+   "hoi": "Trộn màu đỏ với màu vàng được màu gì?",
+   "dung": "Màu cam",
+   "sai_1": "Màu tím",
+   "sai_2": "Màu xanh lá",
+   "hinh": "🎨"
+  },
+  {
+   "hoi": "Trộn màu đỏ với màu xanh dương được màu gì?",
+   "dung": "Màu tím",
+   "sai_1": "Màu vàng",
+   "sai_2": "Màu cam",
+   "hinh": "🎨"
+  },
+  {
+   "hoi": "3 quả táo thêm 2 quả táo là mấy quả?",
+   "dung": "5 quả",
+   "sai_1": "4 quả",
+   "sai_2": "6 quả",
+   "hinh": "🍎"
+  },
+  {
+   "hoi": "Có 5 cái kẹo, ăn 1 cái thì còn mấy cái?",
+   "dung": "4 cái",
+   "sai_1": "6 cái",
+   "sai_2": "3 cái",
+   "hinh": "🍬"
+  },
+  {
+   "hoi": "Số nào đứng ngay sau số 9?",
+   "dung": "Số 10",
+   "sai_1": "Số 8",
+   "sai_2": "Số 7",
+   "hinh": "🔟"
+  },
+  {
+   "hoi": "Một đôi dép có mấy chiếc?",
+   "dung": "2 chiếc",
+   "sai_1": "1 chiếc",
+   "sai_2": "3 chiếc",
+   "hinh": "👡"
+  }
+ ]
+}

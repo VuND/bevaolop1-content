@@ -1,0 +1,53 @@
+{
+ "mo_ta": "Mức nâng cao: kiểu so sánh. hon = 'A … B', nhat / kem_nhat = câu hỏi ai nhất; en_* = tiếng Anh.",
+ "kieu": [
+  {
+   "hon": "cao hơn",
+   "nhat": "cao nhất",
+   "kem_nhat": "thấp nhất",
+   "en_hon": "is taller than",
+   "en_nhat": "Who is the tallest?",
+   "en_kem_nhat": "Who is the shortest?"
+  },
+  {
+   "hon": "chạy nhanh hơn",
+   "nhat": "chạy nhanh nhất",
+   "kem_nhat": "chạy chậm nhất",
+   "en_hon": "runs faster than",
+   "en_nhat": "Who runs the fastest?",
+   "en_kem_nhat": "Who runs the slowest?"
+  },
+  {
+   "hon": "nhiều kẹo hơn",
+   "nhat": "nhiều kẹo nhất",
+   "kem_nhat": "ít kẹo nhất",
+   "en_hon": "has more candies than",
+   "en_nhat": "Who has the most candies?",
+   "en_kem_nhat": "Who has the fewest candies?"
+  },
+  {
+   "hon": "nặng hơn",
+   "nhat": "nặng nhất",
+   "kem_nhat": "nhẹ nhất",
+   "en_hon": "is heavier than",
+   "en_nhat": "Who is the heaviest?",
+   "en_kem_nhat": "Who is the lightest?"
+  },
+  {
+   "hon": "nhiều tuổi hơn",
+   "nhat": "nhiều tuổi nhất",
+   "kem_nhat": "ít tuổi nhất",
+   "en_hon": "is older than",
+   "en_nhat": "Who is the oldest?",
+   "en_kem_nhat": "Who is the youngest?"
+  },
+  {
+   "hon": "đọc nhiều sách hơn",
+   "nhat": "đọc nhiều sách nhất",
+   "kem_nhat": "đọc ít sách nhất",
+   "en_hon": "reads more books than",
+   "en_nhat": "Who reads the most books?",
+   "en_kem_nhat": "Who reads the fewest books?"
+  }
+ ]
+}

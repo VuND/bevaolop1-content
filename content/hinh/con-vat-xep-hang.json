@@ -1,0 +1,125 @@
+{
+ "mo_ta": "Con vật xếp thành hàng cho bài vị trí (trái/phải, đứng thứ mấy, ở giữa). en = tên tiếng Anh số ít.",
+ "con_vat": [
+  {
+   "hinh": "🐶",
+   "ten": "con chó",
+   "en": "dog"
+  },
+  {
+   "hinh": "🐱",
+   "ten": "con mèo",
+   "en": "cat"
+  },
+  {
+   "hinh": "🐮",
+   "ten": "con bò",
+   "en": "cow"
+  },
+  {
+   "hinh": "🐷",
+   "ten": "con lợn",
+   "en": "pig"
+  },
+  {
+   "hinh": "🐔",
+   "ten": "con gà",
+   "en": "chicken"
+  },
+  {
+   "hinh": "🐰",
+   "ten": "con thỏ",
+   "en": "rabbit"
+  },
+  {
+   "hinh": "🐟",
+   "ten": "con cá",
+   "en": "fish"
+  },
+  {
+   "hinh": "🐘",
+   "ten": "con voi",
+   "en": "elephant"
+  },
+  {
+   "hinh": "🦋",
+   "ten": "con bướm",
+   "en": "butterfly"
+  },
+  {
+   "hinh": "🐤",
+   "ten": "con gà con",
+   "en": "chick"
+  },
+  {
+   "hinh": "🐸",
+   "ten": "con ếch",
+   "en": "frog"
+  },
+  {
+   "hinh": "🐢",
+   "ten": "con rùa",
+   "en": "turtle"
+  },
+  {
+   "hinh": "🐻",
+   "ten": "con gấu",
+   "en": "bear"
+  },
+  {
+   "hinh": "🦁",
+   "ten": "con sư tử",
+   "en": "lion"
+  },
+  {
+   "hinh": "🐯",
+   "ten": "con hổ",
+   "en": "tiger"
+  },
+  {
+   "hinh": "🐵",
+   "ten": "con khỉ",
+   "en": "monkey"
+  },
+  {
+   "hinh": "🦊",
+   "ten": "con cáo",
+   "en": "fox"
+  },
+  {
+   "hinh": "🐼",
+   "ten": "con gấu trúc",
+   "en": "panda"
+  },
+  {
+   "hinh": "🐨",
+   "ten": "con gấu túi",
+   "en": "koala"
+  },
+  {
+   "hinh": "🦒",
+   "ten": "con hươu cao cổ",
+   "en": "giraffe"
+  },
+  {
+   "hinh": "🦓",
+   "ten": "con ngựa vằn",
+   "en": "zebra"
+  },
+  {
+   "hinh": "🐧",
+   "ten": "con chim cánh cụt",
+   "en": "penguin"
+  },
+  {
+   "hinh": "🦆",
+   "ten": "con vịt",
+   "en": "duck"
+  },
+  {
+   "hinh": "🐝",
+   "ten": "con ong",
+   "en": "bee"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "mo_ta": "Toán có lời văn mức nâng cao: thêm rồi bớt. {a} = số lúc đầu, {b} = số thêm vào, {c} = số bớt đi. Đáp án = a + b − c.",
+ "bai": [
+  {
+   "hinh": "🌸",
+   "vi": "Mai có {a} bông hoa, hái thêm {b} bông, rồi tặng bạn {c} bông. Mai còn mấy bông hoa?",
+   "en": "Mai has {a} flowers. She picks {b} more, then gives {c} to a friend. How many flowers does Mai have now?"
+  },
+  {
+   "hinh": "🔵",
+   "vi": "Nam có {a} viên bi, bố cho thêm {b} viên, Nam cho em {c} viên. Nam còn mấy viên bi?",
+   "en": "Nam has {a} marbles. Dad gives him {b} more, then he gives {c} to his little brother. How many marbles does Nam have now?"
+  },
+  {
+   "hinh": "🐦",
+   "vi": "Trên cành có {a} con chim, {b} con nữa bay đến, rồi {c} con bay đi. Trên cành còn mấy con chim?",
+   "en": "There are {a} birds on a branch. {b} more fly in, then {c} fly away. How many birds are on the branch now?"
+  },
+  {
+   "hinh": "🍬",
+   "vi": "Lan có {a} cái kẹo, mẹ cho thêm {b} cái, Lan ăn {c} cái. Lan còn mấy cái kẹo?",
+   "en": "Lan has {a} candies. Mum gives her {b} more, and she eats {c}. How many candies does Lan have now?"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "mo_ta": "Bài toán bớt đi (mức cơ bản). {a} = số lúc đầu, {b} = số bớt đi. Bé tìm số còn lại.",
+ "bai": [
+  {
+   "hinh": "🎈",
+   "vi": "Có {a} quả bóng, bay mất {b}. Còn lại mấy?",
+   "en": "There are {a} balloons. {b} fly away. How many are left?"
+  },
+  {
+   "hinh": "🐤",
+   "vi": "Có {a} con gà con, chạy đi {b}. Còn lại mấy?",
+   "en": "There are {a} chicks. {b} run away. How many are left?"
+  },
+  {
+   "hinh": "🍓",
+   "vi": "Có {a} quả dâu, ăn đi {b}. Còn lại mấy?",
+   "en": "There are {a} strawberries. {b} are eaten. How many are left?"
+  },
+  {
+   "hinh": "🌸",
+   "vi": "Có {a} bông hoa, tặng bạn {b}. Còn lại mấy?",
+   "en": "There are {a} flowers. {b} are given to a friend. How many are left?"
+  },
+  {
+   "hinh": "🐦",
+   "vi": "Có {a} con chim, {b} con bay đi. Còn lại mấy con?",
+   "en": "There are {a} birds. {b} fly away. How many are left?"
+  },
+  {
+   "hinh": "🐟",
+   "vi": "Có {a} con cá, {b} con bơi đi. Còn lại mấy con?",
+   "en": "There are {a} fish. {b} swim away. How many are left?"
+  },
+  {
+   "hinh": "🍪",
+   "vi": "Có {a} cái bánh quy, em ăn {b} cái. Còn lại mấy cái?",
+   "en": "There are {a} cookies. {b} are eaten. How many are left?"
+  },
+  {
+   "hinh": "🐸",
+   "vi": "Có {a} con ếch, {b} con nhảy xuống ao. Còn lại mấy con?",
+   "en": "There are {a} frogs. {b} jump into the pond. How many are left?"
+  }
+ ]
+}
