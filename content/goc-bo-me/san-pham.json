@@ -1,0 +1,6 @@
+{
+ "mo_ta": "Sản phẩm gợi ý ở Góc bố mẹ. App tự đổi sang sản phẩm tiếp theo mỗi 30 giây. ten = tên sản phẩm, mo_ta = một dòng giới thiệu ngắn, link = link Shopee (bắt buộc https://s.shopee.vn/..., shopee.vn hoặc shp.ee), anh = link ảnh https (không bắt buộc, để trống thì dùng ảnh có sẵn). Không cần tăng version trong manifest khi sửa file này.",
+ "san_pham": [
+  {"ten": "Bộ truyện “Nhím con vào lớp Một”", "mo_ta": "Truyện tranh giúp bé tự tin bước vào lớp 1 · xem trên Shopee", "link": "https://s.shopee.vn/5qAN5IapXW", "anh": ""}
+ ]
+}
