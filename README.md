@@ -47,6 +47,19 @@ GitHub có thể mất tới 5 phút mới hiện bản mới.
 
 Đầu mỗi file có dòng `"mo_ta"` giải thích các trường. Các dạng toán số (cộng trừ số, đồng hồ, khung 10 ô…) do app tự sinh số nên không có file.
 
+## Góc bố mẹ: sản phẩm gợi ý
+
+File `goc-bo-me/san-pham.json` chứa các sản phẩm hiện ở Góc bố mẹ (cuối mỗi trang của app). App đổi sang sản phẩm tiếp theo mỗi 30 giây.
+Sửa file này **không cần tăng `version`**: app đọc lại file mỗi lần mở và 30 phút một lần.
+
+```json
+  {"ten": "Bộ truyện “Nhím con vào lớp Một”", "mo_ta": "Truyện tranh giúp bé tự tin vào lớp 1", "link": "https://s.shopee.vn/xxxx", "anh": ""}
+```
+
+- `link` chỉ nhận link Shopee bắt đầu bằng `https://` (s.shopee.vn, shopee.vn, shp.ee). Link khác sẽ bị app bỏ qua.
+- `anh` là link ảnh `https://` (ví dụ ảnh sản phẩm trên Shopee). Để trống thì app dùng ảnh có sẵn.
+- Bố mẹ vẫn phải giải một phép tính trước khi mở link, và link luôn được ghi rõ là link liên kết.
+
 ## Ví dụ thêm câu hỏi
 
 Thêm một câu Rung chuông vàng: mở `rung-chuong-vang/cau-hoi.json`, thêm vào cuối danh sách `cau_hoi`
