@@ -1,6 +1,41 @@
 {
  "mo_ta": "Sản phẩm gợi ý ở Góc bố mẹ. App tự đổi sang sản phẩm tiếp theo mỗi 30 giây. ten = tên sản phẩm, mo_ta = một dòng giới thiệu ngắn, link = link Shopee (bắt buộc https://s.shopee.vn/..., shopee.vn hoặc shp.ee), anh = link ảnh https (không bắt buộc, để trống thì dùng ảnh có sẵn). Không cần tăng version trong manifest khi sửa file này.",
  "san_pham": [
-  {"ten": "Bộ truyện “Nhím con vào lớp Một”", "mo_ta": "Truyện tranh giúp bé tự tin bước vào lớp 1 · xem trên Shopee", "link": "https://s.shopee.vn/5qAN5IapXW", "anh": ""}
+  {
+   "ten": "Bộ 5 cuốn Ehon “Khám phá 4 mùa”",
+   "mo_ta": "Sách tranh Ehon cho bé 1–3 tuổi · xem trên Shopee",
+   "link": "https://shopee.vn/product/932994585/21884868500?exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEkwAAAAzaI2XtLpRcs36KGmYsC2Azc6OEZxYvyjnHj2mpvhANHrIsZSouOsmLddePjgroGk-pujE-5MADX8VbEAK3-bWnMmufYCohSain98iSd6PIb-om9pDUbgsz98Qc_b_YjaqtE9qFpgQk_za7ljVpnrVEBWdBD8KiPXGsZstHSeBNVdzinLGF_HqM34qXyzuQSg&lang=vi&mmp_pid=an_17341310247&uls_trackid=57g0q7bg003h&utm_campaign=id_4oJnWaqH01d&utm_content=----&utm_medium=affiliates&utm_source=an_17341310247&utm_term=g3gn3gcmszn3",
+   "anh": "https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-mdvg8b6ou2zhbf"
+  },
+  {
+   "ten": "Combo 5 cuốn thơ “Bộ sách đầu tiên của bé”",
+   "mo_ta": "Sách bồi cứng cho bé 0–2 tuổi: gia đình, cơ thể, số đếm, màu sắc, hình khối",
+   "link": "https://shopee.vn/product/418038168/50904656440?exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEkwAAAAy4C-pyc34gkHE4rtdd181hgom7cyOToqHoCYjSWRBGW_NtUbY6QR4yi7ABcrxX3A1MonU0F6uRCmyKvXWmno9KGqiNcT4Ud3zA7oVcN_2JaODyllFZrm4J-7KlOKineCVJXfM1gqEKVlBFiCSA0lHpwbx7A1B2WOHrCDajp0dXXxQuemr9lq4BUJ1HclDEmQ&lang=vi&mmp_pid=an_17341310247&uls_trackid=57g0qgek023m&utm_campaign=id_7nEFzr5DXhd&utm_content=----&utm_medium=affiliates&utm_source=an_17341310247&utm_term=g3gnawangwh1",
+   "anh": "https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mipb3nw29ybm9e"
+  },
+  {
+   "ten": "Trọn bộ 4 cuốn “Một cuộc phiêu lưu ra trò và rắc rối”",
+   "mo_ta": "Tủ sách thiếu nhi của nhà văn Toon Tellegen · xem trên Shopee",
+   "link": "https://shopee.vn/product/150868589/27221345899?exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEkwAAAAzhRjv51ZsGhBzVWICY9DNNmMCCl1O1VlxMzPgyc5zJyL3Qhm06cI2HroL2_75RULd0MKeyxXyjsYzPcmvQZG_anD-8P9WRN1PUQ2ef6NX814uXmVwkfa-uPRbT7TNVQ_gNeXknQEWYNxFJRAVNadrolvnWewdFx3Wy4yj6czBj2y7RpO4Z1cV4OQgb0AD0aA&lang=vi&mmp_pid=an_17341310247&uls_trackid=57g0qhek004c&utm_campaign=id_A2WX5iOX74n&utm_content=----&utm_medium=affiliates&utm_source=an_17341310247&utm_term=g3gnbq4kbvxg",
+   "anh": "https://down-vn.img.susercontent.com/file/sg-11134201-7rfgm-m42m78zvw2mqb4"
+  },
+  {
+   "ten": "Bi bô bé hỏi – bộ 10 cuốn",
+   "mo_ta": "Rèn thói quen tốt và khám phá kiến thức cho bé 2–5 tuổi",
+   "link": "https://shopee.vn/product/26639490/24311545787?exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEkQAAAAyU0f8c0-WgQiOMYjvZ_AtiHf8Pf9-UyEcHKPvLPreTF9R4IFYjjc8kK1CfGmL7Ahn6zRqEUhliKRyGTgagWFiCByE_l4P7VkL2hCzFGbv9xxoa557blImfl2HhLY-idYcoDGa2fE8uKO4q9nD7OFuTdfIKvsAHkU-BMIzgRGf_a2BGLJLQOxDcoLgvQK0&lang=vi&mmp_pid=an_17341310247&uls_trackid=57g0qgu1002q&utm_campaign=id_33t7mUbGB7l&utm_content=----&utm_medium=affiliates&utm_source=an_17341310247&utm_term=g3gnbaodix2t",
+   "anh": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lr46ui87cfk48b"
+  },
+  {
+   "ten": "Sách cho bé từ Mọt sách Mogu",
+   "mo_ta": "Xem sản phẩm trên Shopee",
+   "link": "https://shopee.vn/opaanlp/932994585/55912797388?__mobile__=1&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEkwAAAAwdZ3izYtstvmenHlutmhIJnsm9_-xUokX-ENohjSgExDsLr225zwzbWTUHmp2fyAYtGtaUT4P-prX6c4ThGhCfkbsR0PZRCA9sCzMA1iPY2G8I0GpIAVH2FYr3rCvQwpl-n7oRYIuzrepSknymEcGnoELLvl8LB1AgW6XTDosZK6S9ZVxnhMqM0eNMrN6kfg&lang=vi&mmp_pid=an_17341310247&uls_trackid=57g0qli9004c&utm_campaign=id_3HtlDYySqqr&utm_content=----&utm_medium=affiliates&utm_source=an_17341310247&utm_term=g3gnf3gqit2b",
+   "anh": ""
+  },
+  {
+   "ten": "Bộ truyện “Nhím con vào lớp Một”",
+   "mo_ta": "Truyện tranh giúp bé tự tin bước vào lớp 1 · xem trên Shopee",
+   "link": "https://s.shopee.vn/5qAN5IapXW",
+   "anh": ""
+  }
  ]
 }
